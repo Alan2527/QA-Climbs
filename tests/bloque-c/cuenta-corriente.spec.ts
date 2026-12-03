@@ -353,8 +353,11 @@ test.describe('Cobranzas — cuenta corriente del cliente y del proveedor', () =
         const renglon = xls.lineas.find((l) => l.includes(f[1])) ?? '';
         expect.soft(renglon, `Excel de la cuenta del cliente: tiene que traer el comprobante ${f[1]}`).not.toBe('');
         if (!renglon) continue;
-        exigirImporteEnDocumento(renglon, 'Excel de la cuenta del cliente', `el Debe de ${f[1]}`, numero(f[5] ?? ''));
-        exigirImporteEnDocumento(renglon, 'Excel de la cuenta del cliente', `el Haber de ${f[1]}`, numero(f[6] ?? ''));
+        // Un Debe o Haber en 0 sale como celda vacia en el Excel: solo se exigen los importes.
+        const debe = numero(f[5] ?? '');
+        const haber = numero(f[6] ?? '');
+        if (debe) exigirImporteEnDocumento(renglon, 'Excel de la cuenta del cliente', `el Debe de ${f[1]}`, debe);
+        if (haber) exigirImporteEnDocumento(renglon, 'Excel de la cuenta del cliente', `el Haber de ${f[1]}`, haber);
       }
     });
 

@@ -237,7 +237,10 @@ test.describe('Files — alta manual de servicio', () => {
       const relacion = r!.venta.valor / r!.costo.valor;
       const combo = r!.fila.getByRole('combobox', { name: /^Idioma · / });
       await expect(combo, 'Con idiomas configurados, el listado tiene que mostrar el combo de la columna Idioma').toBeVisible();
-      await combo.selectOption({ label: 'English' });
+      // La opcion trae el recargo en el rotulo ("English (+4.730,00)"): se elige por el comienzo.
+      const ingles = await combo.locator('option').filter({ hasText: /^\s*(English|Ingl[eé]s)\b/ }).first().getAttribute('value');
+      expect(ingles, 'El combo de idioma tiene que ofrecer English').not.toBeNull();
+      await combo.selectOption(ingles!);
       const importes = (await r!.fila.locator('td').allInnerTexts()).map((t) => t.replace(/\s+/g, ' ').trim()).filter((t) => /^[A-Z]{3} [\d.,]+$/.test(t));
       const costoCon = numero(importes[0] ?? '');
       const ventaCon = numero(importes[1] ?? '');
