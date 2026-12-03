@@ -88,7 +88,10 @@ test.describe('Idioma del servicio: de la ficha al carrito', () => {
         for (const nombre of [IDIOMAS.base, IDIOMAS.conRecargo]) {
           expect(opciones, `El selector tiene que ofrecer ${nombre}`).toContain(nombre);
         }
-        expect(await idioma.evaluate((s: HTMLSelectElement) => s.options[s.selectedIndex]?.text.trim()), 'El idioma por defecto de la ficha tiene que ser el base').toBe(IDIOMAS.base);
+        // T-101 (01/12): no hay idioma por defecto. La ficha arranca en "Elija el idioma" y no deja agregar hasta elegir uno.
+        expect(await idioma.evaluate((s: HTMLSelectElement) => s.options[s.selectedIndex]?.text.trim()), 'Sin elegir, el selector tiene que pedir el idioma (T-101)').toMatch(/^Elija el idioma/i);
+        await idioma.selectOption({ label: IDIOMAS.base });
+        await page.waitForLoadState('networkidle').catch(() => {});
       });
 
       await paso(page, 'Idioma base: elegir los pasajeros y leer el total de la ficha', async () => {
