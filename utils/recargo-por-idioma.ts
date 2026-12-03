@@ -123,7 +123,7 @@ export async function recargoEnFichaYCarritoNuevo(page: Page, s: ServicioConReca
     const enBuenosAires = s.pais === 'Argentina' && s.ciudad === 'Buenos Aires';
     await web.buscarServicios(s.fecha, s.tipo, enBuenosAires ? undefined : { pais: s.pais, ciudad: s.ciudad });
     await web.elegirServicio(s.termino, s.nombre);
-    const idioma = page.locator('main').getByRole('combobox', { name: 'Idioma del servicio' });
+    const idioma = web.idiomaDeLaModalidad(s.modalidad);
     await expect(idioma, 'La ficha tiene que mostrar el selector "Idioma del servicio"').toBeVisible();
     const opciones = (await idioma.locator('option').allInnerTexts()).map((t) => t.trim());
     await adjuntarTexto(`${titulo}: idiomas de la ficha`, opciones.join(' | '));

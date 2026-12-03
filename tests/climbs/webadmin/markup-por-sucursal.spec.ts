@@ -93,7 +93,7 @@ test.describe('WebAdmin — markup por sucursal', () => {
       await web.vaciarCarrito();
       await web.buscarServicios(FECHA_CUSCO, 'Excursión', { pais: PERU, ciudad: CUSCO.destino! });
       await web.elegirServicio(CUSCO.terminoBusqueda, CUSCO.nombre);
-      const idioma = portal.locator('main').getByRole('combobox', { name: 'Idioma del servicio' });
+      const idioma = web.idiomaDeLaModalidad('Regular');
       await expect(idioma, 'La ficha de Cusco tiene que mostrar el selector "Idioma del servicio"').toBeVisible();
       const opciones = (await idioma.locator('option').allInnerTexts()).map((t) => t.trim());
       await adjuntarTexto(`${titulo}: idiomas de la ficha`, opciones.join(' | '));

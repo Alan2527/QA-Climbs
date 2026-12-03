@@ -72,7 +72,7 @@ test.describe('Reservas', () => {
       // El minimo se lee de la pantalla ("Minimo 2 pasajeros"), no se fija en el test.
       reserva.cantidadPax = await portal.minimoDePasajeros(reserva.modalidad);
       expect(reserva.cantidadPax, 'La ficha tiene que declarar la cantidad de pax').toBeGreaterThan(0);
-      await page.locator('main').getByRole('combobox', { name: 'Idioma del servicio' }).selectOption({ label: IDIOMA_CON_RECARGO });
+      await portal.idiomaDeLaModalidad(reserva.modalidad).selectOption({ label: IDIOMA_CON_RECARGO });
       await portal.elegirPasajeros(reserva.modalidad, reserva.cantidadPax);
       // La ficha recalcula por API al cambiar idioma o pasajeros: se lee el total cuando deja de cambiar.
       let previo = '';

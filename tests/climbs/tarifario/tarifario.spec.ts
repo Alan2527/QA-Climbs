@@ -296,7 +296,12 @@ test.describe('Tarifario', () => {
       await adjuntarTexto('Ficha tecnica: base vs pantalla', `OBSERVACIONES:\n${observaciones.map((o) => `${o.prioritaria ? '*' : '-'} ${o.texto}`).join(SALTO)}\n\nCAMPOS:\n${campos.map((c) => `${c.etiqueta}: ${c.valor}`).join(SALTO)}`);
       if (ficha.observaciones) expect.soft(observaciones.map((o) => `${o.prioritaria ? '*' : '-'} ${norm(o.texto)}`), 'Las observaciones tienen que coincidir con las de la base')
         .toEqual(ficha.observaciones.map((o: any) => `${o.prioritaria ? '*' : '-'} ${norm(o.texto)}`));
-      if (ficha.idiomasEnFicha) expect.soft(norm(valorDe('Idiomas')), `El campo Idiomas tiene que ser exactamente "${ficha.idiomasEnFicha}"`).toBe(norm(ficha.idiomasEnFicha));
+      if (ficha.idiomasEnFicha) {
+        // US 5086: "Los idiomas se tienen que ver en el mismo idioma": Español, Inglés, Portugués (igual que en el portal actual).
+        const enEspanol: Record<string, string> = { English: 'Inglés', Portuguese: 'Portugués', Portugues: 'Portugués', French: 'Francés', Italian: 'Italiano', German: 'Alemán', Chinese: 'Chino' };
+        const esperados = ficha.idiomasEnFicha.split(',').map((x: string) => x.trim()).map((x: string) => enEspanol[x] ?? x).join(', ');
+        expect.soft(norm(valorDe('Idiomas')), `El campo Idiomas tiene que ser exactamente "${esperados}" (US 5086)`).toBe(norm(esperados));
+      }
       if (ficha.puntoDeEncuentro) expect.soft(norm(valorDe('Punto de encuentro')), 'El punto de encuentro tiene que ser exactamente el de la base').toBe(norm(ficha.puntoDeEncuentro));
       if (ficha.dropOff) expect.soft(norm(valorDe('Drop')), 'El drop-off tiene que ser exactamente el de la base').toBe(norm(ficha.dropOff));
       if (ficha.duraciones) expect.soft(valorDe('Duraci').match(/\d{1,2}:\d{2}/g) ?? [], `La duracion tiene que mostrar exactamente ${ficha.duraciones.join(' y ')}`).toEqual(ficha.duraciones);
