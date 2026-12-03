@@ -11,12 +11,12 @@ export type DatosDeLaCotizacion = {
  * /sales/group-quotes): reemplaza a Budgets/BudgetDetail del WebAdmin. "Crear grupo" abre la
  * ficha "Nuevo grupo" (Sucursal, Inicio del viaje, Referencia, Titulo, Itinerario, Agencia,
  * Ejecutivo, Markup, Tipo de cambio, Pasajeros); guardada, aparecen las demas solapas
- * (Destinos, Servicios / Restaurantes...) y en la cabecera "Crear reserva".
+ * (Destinos, Servicios...; desde la T-290 del 30/11 las solapas son Detalle y Servicios) y en la cabecera "Crear reserva".
  */
 export class CotizacionGrupoNuevaPage {
   constructor(private readonly page: Page) {}
 
-  get ficha(): Locator { return this.page.getByRole('dialog').filter({ has: this.page.getByRole('tab', { name: 'Detalle de la cotización' }) }).first(); }
+  get ficha(): Locator { return this.page.getByRole('dialog').filter({ has: this.page.getByRole('tab', { name: 'Detalle', exact: true }) }).first(); }
   get pie(): Locator { return this.ficha.getByRole('contentinfo').last(); }
   get botonCrearReserva(): Locator { return this.ficha.getByRole('button', { name: 'Crear reserva' }); }
 
@@ -31,10 +31,10 @@ export class CotizacionGrupoNuevaPage {
     }).toPass({ timeout: 60_000 });
   }
 
-  async abrir(id: number, solapa = 'Detalle de la cotización') {
+  async abrir(id: number, solapa = 'Detalle') {
     await this.page.goto(`/sales/group-quotes/${id}`);
     await expect(this.ficha.locator('#bq-reference'), `La cotizacion ${id} tiene que abrir`).not.toHaveValue('', { timeout: 60_000 });
-    if (solapa !== 'Detalle de la cotización') {
+    if (solapa !== 'Detalle') {
       await this.ficha.getByRole('tab', { name: new RegExp(`^${solapa}`) }).click();
       await this.page.waitForLoadState('networkidle').catch(() => {});
     }
@@ -85,7 +85,7 @@ export class CotizacionGrupoNuevaPage {
     return id;
   }
 
-  /** Las filas de una solapa con grilla (Destinos, Servicios / Restaurantes), como texto. */
+  /** Las filas de una solapa con grilla (Destinos, Servicios), como texto. */
   async filas(solapa: string): Promise<string[][]> {
     await this.ficha.getByRole('tab', { name: new RegExp(`^${solapa}`) }).click();
     await this.page.waitForLoadState('networkidle').catch(() => {});

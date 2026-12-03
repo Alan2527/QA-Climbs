@@ -1,9 +1,10 @@
-import { test, expect } from '@playwright/test';
+import { test, expect, Page } from '@playwright/test';
 import { NoAsignadosNuevaPage } from '../../../pages/climbs/no-asignados.page';
 import { FacturaProveedorNuevaPage } from '../../../pages/climbs/factura-proveedor.page';
 import { OrdenDePagoNuevaPage } from '../../../pages/climbs/orden-de-pago.page';
 import { paso, adjuntarTexto, formatearFecha, numeroDelFile, reiniciarNumeracionDePasos, importeANumero } from '../../../utils/pasos';
 import { reservarServicioYGenerarFile, armarFacturaAprobada, cajaDeRegresion, PROVEEDOR_DE_REGRESION } from '../comun/precondiciones';
+import { leerDescarga, exigirImporteEnDocumento, importesDelDocumento } from '../../../utils/documentos';
 
 /**
  * COBRANZAS — app nueva (ClimbsApp). Bandejas de no asignados.
@@ -27,6 +28,24 @@ const importeDeLaFila = (texto: string) => {
 test.describe('Cobranzas — bandejas de no asignados', () => {
   test.beforeEach(() => reiniciarNumeracionDePasos());
 
+  /**
+   * "Exportar a Excel" de la bandeja abierta: el archivo tiene que traer la fila que muestra
+   * la pantalla, con su importe (regla 11 de la skill). Si la clave aparece en varias filas
+   * (el servicio y su Adicional Idioma del mismo file), alcanza con que una tenga el importe.
+   */
+  const exigirEnElExcel = async (page: Page, que: string, clave: string, valor: number | null) => {
+    const [descarga] = await Promise.all([
+      page.waitForEvent('download', { timeout: 120_000 }),
+      page.getByRole('button', { name: 'Exportar a Excel', exact: true }).first().click(),
+    ]);
+    const xls = await leerDescarga(descarga, 'xls', `Excel de ${que}`);
+    const renglones = xls.lineas.filter((l) => l.includes(clave));
+    expect.soft(renglones.length, `Excel de ${que}: tiene que traer la fila de ${clave} que muestra la pantalla`).toBeGreaterThan(0);
+    if (!renglones.length) return;
+    const conElImporte = renglones.find((l) => importesDelDocumento(l).some((n) => valor !== null && Math.abs(Math.abs(n) - valor) <= 0.01));
+    exigirImporteEnDocumento(conElImporte ?? renglones[0], `Excel de ${que}`, `el importe de ${clave}`, valor);
+  };
+
   test('No asignados: el item y la factura figuran pendientes y salen al imputar', async ({ page }) => {
     test.setTimeout(900_000);
     const bandejas = new NoAsignadosNuevaPage(page);
@@ -49,6 +68,7 @@ test.describe('Cobranzas — bandejas de no asignados', () => {
       await adjuntarTexto('Fila del item en la bandeja', filaDelItem);
       expect(importeDeLaFila(filaDelItem), `La bandeja tiene que mostrar el item por su costo. Fila: ${filaDelItem}`).toEqual({ moneda: pre.costoDelItem.moneda, valor: total });
       expect(figura, `El item del file ${pre.fileCode}, sin factura de proveedor, tiene que figurar como no asignado`).toBe(true);
+      await exigirEnElExcel(page, 'servicios sin asignar', numeroDeFile, total);
     });
 
     await paso(page, 'Cargar la factura del proveedor y aprobarla sin imputar', async () => {
@@ -75,6 +95,7 @@ test.describe('Cobranzas — bandejas de no asignados', () => {
       await adjuntarTexto('Fila de la factura en la bandeja', filaDeLaFactura);
       expect(importeDeLaFila(filaDeLaFactura), `La bandeja tiene que mostrar la factura por su total. Fila: ${filaDeLaFactura}`).toEqual({ moneda: pre.costoDelItem.moneda, valor: total });
       expect(figura, `La factura ${numero}, aprobada y sin imputar, tiene que figurar como no asignada`).toBe(true);
+      await exigirEnElExcel(page, 'facturas sin asignar', numero, total);
     });
 
     await paso(page, 'Imputar la factura al item del file', async () => {
@@ -136,6 +157,7 @@ test.describe('Cobranzas — bandejas de no asignados', () => {
       await adjuntarTexto('Fila de la orden en la bandeja', filaDeLaOrden);
       expect(importeDeLaFila(filaDeLaOrden), `La bandeja tiene que mostrar la orden por su total. Fila: ${filaDeLaOrden}`).toEqual({ moneda: factura.moneda, valor: total });
       expect(figura, `La orden ${codigo}, aprobada y sin imputar, tiene que figurar como no asignada`).toBe(true);
+      await exigirEnElExcel(page, 'ordenes de pago sin asignar', codigo, total);
     });
 
     await paso(page, 'Imputar la orden ya aprobada a la factura del proveedor', async () => {

@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { CuentaCorrienteNuevaPage, CuentaAbierta, FilaDeLaAgenda, celda, codigoFlexible, elegirFiltro } from '../../../pages/climbs/cuenta-corriente.page';
 import { paso, adjuntarTexto, formatearFecha, numeroDelFile, reiniciarNumeracionDePasos } from '../../../utils/pasos';
+import { leerDescarga, bajarPdfDeLaVistaPrevia, exigirEnDocumento, exigirPatronEnDocumento, exigirImporteEnDocumento } from '../../../utils/documentos';
 import {
   reservarServicioYGenerarFile, armarFacturaAprobada, armarOrdenDePagoAprobada, armarFacturaAlCliente, armarOrdenDeCobroAprobada,
   PROVEEDOR_DE_REGRESION,
@@ -132,7 +133,41 @@ test.describe('Cobranzas — cuenta corriente del cliente y del proveedor', () =
       expect(Math.abs(t['Debe'] - debe.suma), 'El Debe total es la suma del Debe de los movimientos').toBeLessThanOrEqual(tolerancia);
       expect(Math.abs(t['Haber'] - haber.suma), 'El Haber total es la suma del Haber de los movimientos').toBeLessThanOrEqual(tolerancia);
       expect(Math.abs(t['Saldo'] - (debe.suma - haber.suma)), 'El Saldo total es el Debe menos el Haber').toBeLessThanOrEqual(tolerancia);
-      await cliente.page.close();
+    });
+
+    // Lo que la persona imprime o baja de la cuenta tiene que ser lo de la grilla (regla 11 de la skill).
+    await paso(page, 'Imprimir la cuenta del cliente y bajar el PDF: trae la carta, el cobro y los totales', async () => {
+      const p = cliente.page;
+      const t = await cliente.totales();
+      await p.getByRole('button', { name: 'Imprimir', exact: true }).first().click();
+      const vista = p.getByRole('dialog').filter({ has: p.getByRole('button', { name: 'Descargar PDF', exact: true }) });
+      await expect(vista, 'Imprimir tiene que abrir la cuenta para imprimir o descargar').toBeVisible({ timeout: 60_000 });
+      const pdf = await bajarPdfDeLaVistaPrevia(p, vista, 'Cuenta del cliente en PDF');
+      exigirEnDocumento(pdf, 'Cuenta del cliente en PDF', { 'el cliente': base.cliente });
+      exigirPatronEnDocumento(pdf, 'Cuenta del cliente en PDF', `la carta ${carta.comprobante}`, codigoFlexible(carta.comprobante));
+      exigirPatronEnDocumento(pdf, 'Cuenta del cliente en PDF', `la orden de cobro ${ordenDeCobro}`, codigoFlexible(ordenDeCobro));
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Debe total', t['Debe']);
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Haber total', t['Haber']);
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Saldo total', t['Saldo']);
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', `el total de la carta ${carta.comprobante}`, carta.total);
+      await vista.getByRole('button', { name: /^(Cerrar|Close|Cancelar)$/ }).first().click();
+    });
+
+    await paso(page, 'Exportar a Excel la cuenta del cliente: trae la carta con su Debe y el cobro con su Haber', async () => {
+      const p = cliente.page;
+      const [descarga] = await Promise.all([
+        p.waitForEvent('download', { timeout: 120_000 }),
+        p.getByRole('button', { name: 'Exportar a Excel', exact: true }).first().click(),
+      ]);
+      const xls = await leerDescarga(descarga, 'xls', 'Excel de la cuenta del cliente');
+      const renglon = (codigo: string) => xls.lineas.find((l) => codigoFlexible(codigo).test(l)) ?? '';
+      const deLaCarta = renglon(carta.comprobante);
+      const delCobro = renglon(ordenDeCobro);
+      expect.soft(deLaCarta, `Excel de la cuenta del cliente: tiene que traer la carta ${carta.comprobante}`).not.toBe('');
+      expect.soft(delCobro, `Excel de la cuenta del cliente: tiene que traer la orden de cobro ${ordenDeCobro}`).not.toBe('');
+      if (deLaCarta) exigirImporteEnDocumento(deLaCarta, 'Excel de la cuenta del cliente', 'el Debe de la carta', carta.total);
+      if (delCobro) exigirImporteEnDocumento(delCobro, 'Excel de la cuenta del cliente', 'el Haber del cobro', carta.total);
+      await p.close();
     });
 
     // --- Cuenta corriente del proveedor ---

@@ -4,6 +4,7 @@ import { BackofficeNuevoPage } from '../../../pages/climbs/backoffice.page';
 import { paso, adjuntarTexto, reiniciarNumeracionDePasos, fechaDeBusqueda, formatearFecha } from '../../../utils/pasos';
 import { abrirSesionDeOtraAgencia } from '../comun/otra-agencia';
 import { cancelarReservaEnElPortal } from '../comun/cancelar-reserva';
+import { bajarPdfDeLaVistaPrevia, leerDescarga, exigirEnDocumento } from '../../../utils/documentos';
 import candidatos from './datos';
 
 const M = candidatos.markups;
@@ -36,6 +37,7 @@ test.describe('WebAdmin — cotizacion de grupo a reserva', () => {
     };
     let id = 0;
     let reserva = 0;
+    let serviciosConFecha: string[][] = [];
 
     try {
       await paso(page, 'Crear la cotizacion de grupo con el paquete AUTO-QA como itinerario', async () => {
@@ -48,17 +50,45 @@ test.describe('WebAdmin — cotizacion de grupo a reserva', () => {
       await paso(page, 'El itinerario arma los destinos y los servicios del paquete', async () => {
         await cotizacion.abrir(id);
         const destinos = await cotizacion.filas('Destinos');
-        const servicios = await cotizacion.filas('Servicios / Restaurantes');
+        const servicios = await cotizacion.filas('Servicios');
         await adjuntarTexto('Destinos', destinos.map((f) => f.join(' | ')).join(SALTO));
         await adjuntarTexto('Servicios', servicios.map((f) => f.join(' | ')).join(SALTO));
         for (const c of P.ciudades) {
           expect(destinos.some((f) => f.join(' ').includes(c.nombre)), `La cotizacion tiene que tener el destino ${c.nombre}`).toBe(true);
         }
         // Se cuentan por fila con fecha y no por nombre (la Cena Show 163 tiene el detalle despublicado).
-        expect(servicios.filter((f) => /\d{2}\/\d{2}\/\d{4}/.test(f.join(' '))).length,
+        // Desde la T-290 (30/11) la grilla muestra la fecha con el año en dos cifras (02/01/27).
+        expect(servicios.filter((f) => /\d{2}\/\d{2}\/\d{2}/.test(f.join(' '))).length,
           `La cotizacion tiene que traer los ${P.serviciosIncluidos.length} servicios del paquete. Trae:` +
           SALTO + servicios.map((f) => f.join(' | ')).join(SALTO))
           .toBeGreaterThanOrEqual(P.serviciosIncluidos.length);
+        serviciosConFecha = servicios.filter((f) => /\d{2}\/\d{2}\/\d{2}/.test(f.join(' ')));
+      });
+
+      await paso(page, 'La propuesta en PDF y en Word trae el titulo, los destinos y los servicios de la cotizacion', async () => {
+        await cotizacion.abrir(id);
+        const [propuesta] = await Promise.all([
+          page.context().waitForEvent('page'),
+          page.locator('a[href*="/proposal"]').first().click(),
+        ]);
+        const barra = propuesta.locator('.pp-toolbar');
+        await expect(barra, 'La propuesta tiene que abrir con su barra de descarga').toBeVisible({ timeout: 60_000 });
+        // El nombre de cada servicio es la celda mas larga de su fila que no es fecha ni numero.
+        const nombres = serviciosConFecha
+          .map((f) => f.filter((c) => c.length >= 6 && /[A-Za-zÁÉÍÓÚáéíóúñ]{3}/.test(c) && !/\d{2}\/\d{2}\/\d{2}/.test(c)).sort((a, b) => b.length - a.length)[0])
+          .filter(Boolean);
+        const esperados: Record<string, string> = { 'Titulo de la cotizacion': datos.titulo };
+        for (const c of P.ciudades) esperados[`Destino ${c.nombre}`] = c.nombre;
+        for (const n of nombres) esperados[`Servicio ${n}`] = n;
+        const pdf = await bajarPdfDeLaVistaPrevia(propuesta, barra, 'Propuesta en PDF');
+        exigirEnDocumento(pdf, 'Propuesta en PDF', esperados);
+        const [descarga] = await Promise.all([
+          propuesta.waitForEvent('download', { timeout: 180_000 }),
+          barra.getByRole('link', { name: /Word/ }).click(),
+        ]);
+        const word = await leerDescarga(descarga, 'docx', 'Propuesta en Word');
+        exigirEnDocumento(word, 'Propuesta en Word', esperados);
+        await propuesta.close();
       });
 
       await paso(page, 'Crear la reserva desde la cotizacion', async () => {

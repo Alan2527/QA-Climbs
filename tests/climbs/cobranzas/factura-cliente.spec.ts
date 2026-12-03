@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { paso, adjuntarTexto, formatearFecha, numeroDelFile, reiniciarNumeracionDePasos, importeANumero } from '../../../utils/pasos';
 import { reservarServicioYGenerarFile } from '../comun/precondiciones';
+import { bajarPdfDeLaVistaPrevia, exigirEnDocumento, exigirImporteEnDocumento } from '../../../utils/documentos';
 
 /**
  * COBRANZAS — app nueva (ClimbsApp).
@@ -27,6 +28,7 @@ test.describe('Cobranzas', () => {
     const pre = await reservarServicioYGenerarFile(page, sello, { conIdioma: true });
     const digitos = numeroDelFile(pre.fileCode);
     let totalDelComprobante: number | null = null;
+    let comprobante = '';
 
     await paso(page, 'Entrar a Cartas de cobranza y abrir un comprobante nuevo', async () => {
       await page.goto('/finance/invoicing?state=issued&type=2100');
@@ -113,6 +115,26 @@ test.describe('Cobranzas', () => {
       expect(texto, 'Tiene que mostrar la fecha de emision').toContain(formatearFecha(ahora));
       const importes = (texto.match(/(?:[A-Z]{3}|\$)\s*-?\d[\d.]*(?:,\d+)?/g) ?? []).map(importeANumero);
       expect(importes, 'Tiene que mostrar el mismo total con el que se guardo').toContain(totalDelComprobante);
+      comprobante = texto.match(/\b[A-Z]{2}\d{3,}[-\d]*/)?.[0] ?? '';
+    });
+
+    await paso(page, 'Abrir la carta desde Cartas de cobranza y bajar el PDF: trae el file, el cliente y el total', async () => {
+      // Se baja lo que la persona descarga y se compara con el comprobante guardado (regla 11 de la skill).
+      const fila = page.locator('tbody tr').filter({ hasText: digitos }).first();
+      await fila.locator('td').nth(1).click();
+      const vista = page.getByRole('dialog').filter({ has: page.getByRole('button', { name: 'Descargar PDF', exact: true }) });
+      await expect(vista, 'La carta tiene que abrirse para imprimir o descargar').toBeVisible({ timeout: 60_000 });
+      const carta = await bajarPdfDeLaVistaPrevia(page, vista, 'Carta de cobranza');
+      exigirEnDocumento(carta, 'Carta de cobranza', {
+        'el numero del comprobante': comprobante,
+        'el codigo del file': pre.fileCode,
+        'el cliente': pre.cliente,
+        'el pasajero': pre.apellidoDelPax,
+        'el servicio': 'Tigre y Delta',
+        'el Adicional Idioma': 'Adicional Idioma',
+      });
+      exigirImporteEnDocumento(carta, 'Carta de cobranza', 'el total del comprobante', totalDelComprobante);
+      await vista.getByRole('button', { name: /^(Cerrar|Close|Cancelar)$/ }).first().click();
     });
 
     expect(erroresJS, 'La app nueva no tiene que tirar errores de JavaScript durante el flujo').toEqual([]);

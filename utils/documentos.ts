@@ -57,6 +57,7 @@ export async function textoDeXlsx(contenido: Buffer): Promise<string> {
         if (typeof v === 'object' && 'richText' in v) return v.richText.map((r: any) => r.text).join('');
         if (typeof v === 'object' && 'text' in v) return String(v.text);
         if (v instanceof Date) return v.toISOString().slice(0, 10);
+        if (typeof v === 'number') return numeroConFormato(v);
         return String(v);
       });
       renglones.push(celdas.join(' | '));
@@ -76,6 +77,9 @@ export async function textoDeArchivo(contenido: Buffer, nombre: string): Promise
   // SpreadsheetML (el .xls de la app nueva, lib/sheet.ts), HTML, CSV o texto plano: un renglon
   // por fila y las celdas separadas por " | ", como textoDeXlsx.
   return contenido.toString('utf8')
+    // Los numeros de la planilla van crudos ("1234.567"): se escriben con miles y coma decimal
+    // para que numeroLeido no confunda tres decimales con un grupo de miles.
+    .replace(/(<Data ss:Type="Number">)([^<]+)(<\/Data>)/g, (_, a, n, b) => a + numeroConFormato(Number(n)) + b)
     .replace(/<\/(Row|tr)>/gi, '\n')
     .replace(/<\/(Cell|td|th)>/gi, ' | ')
     .replace(/<[^>]+>/g, ' ')
@@ -402,4 +406,10 @@ export function exigirImporteEnDocumento(doc: Documento | string, etiqueta: stri
   const encontrados = importesDelDocumento(doc);
   const esta = encontrados.some((n) => Math.abs(Math.abs(n) - Math.abs(valor)) <= tolerancia);
   expect.soft(esta, `${etiqueta}: el documento tiene que traer ${que} = ${valor}`).toBe(true);
+}
+
+/** Un numero crudo de planilla escrito con punto de miles y coma decimal (1234.567 -> "1.234,567"). */
+function numeroConFormato(n: number): string {
+  if (!Number.isFinite(n)) return String(n);
+  return n.toLocaleString('es-AR', { maximumFractionDigits: 6, useGrouping: true });
 }

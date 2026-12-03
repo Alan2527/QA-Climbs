@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import { OrdenDePagoNuevaPage } from '../../../pages/climbs/orden-de-pago.page';
 import { paso, adjuntarTexto, formatearFecha, reiniciarNumeracionDePasos, importeANumero } from '../../../utils/pasos';
 import { reservarServicioYGenerarFile, armarFacturaAprobada, cajaDeRegresion, PROVEEDOR_DE_REGRESION } from '../comun/precondiciones';
+import { bajarPdfDeLaVistaPrevia, exigirEnDocumento, exigirImporteEnDocumento } from '../../../utils/documentos';
 
 /**
  * COBRANZAS — app nueva (ClimbsApp).
@@ -149,6 +150,23 @@ test.describe('Cobranzas', () => {
       expect(texto.toUpperCase(), 'Aprobada, la orden tiene que figurar como paga en el listado').toContain(datos.estadoAprobada.toUpperCase());
       const importes = (texto.match(/(?:[A-Z]{3}|\$)\s*-?\d[\d.]*(?:,\d+)?/g) ?? []).map(importeANumero);
       expect(importes, 'El listado tiene que mostrar el monto de la orden').toContain(total);
+    });
+
+    await paso(page, 'Imprimir la orden desde el listado: el PDF trae la orden, el proveedor y el monto', async () => {
+      // Se tilda la fila, se imprime y se baja el PDF, como la persona; se compara con la orden (regla 11 de la skill).
+      const fila = page.locator('tbody tr').filter({ hasText: codigo }).first();
+      await fila.getByRole('checkbox').first().check();
+      await page.getByRole('button', { name: /^Imprimir( \(1\))?$/ }).first().click();
+      const vista = page.getByRole('dialog').filter({ has: page.getByRole('button', { name: 'Descargar PDF', exact: true }) });
+      await expect(vista, 'Imprimir tiene que abrir la orden para imprimir o descargar').toBeVisible({ timeout: 60_000 });
+      const pdf = await bajarPdfDeLaVistaPrevia(page, vista, 'Orden impresa');
+      exigirEnDocumento(pdf, 'Orden impresa', {
+        'el numero de la orden': codigo,
+        'el proveedor': PROVEEDOR_DE_REGRESION.razonSocial,
+        'el detalle cargado': datos.detalle.slice(0, 40),
+      });
+      exigirImporteEnDocumento(pdf, 'Orden impresa', 'el monto de la orden', total);
+      await vista.getByRole('button', { name: /^(Cerrar|Close|Cancelar)$/ }).first().click();
     });
 
     expect(erroresJS, 'La app nueva no tiene que tirar errores de JavaScript durante el flujo').toEqual([]);
