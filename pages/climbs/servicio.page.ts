@@ -16,6 +16,20 @@ export function leerRecargos(texto: string): RecargoPorIdioma[] {
 }
 
 /**
+ * Columna "Idiomas" de la grilla de tarifas (desde el #101 del 01/12, reemplaza a "Recargos por
+ * idioma"): cada idioma con su precio final por persona ("Inglés 52.030,00"). El recargo por
+ * pasajero es ese precio menos el costo de la tarifa. Si hay mas de un idioma la celda muestra el
+ * primero y "+N": los demas no se leen.
+ */
+export function leerIdiomas(texto: string, costo: number | null): RecargoPorIdioma[] {
+  const m = (texto || '').replace(/\s+/g, ' ').trim().match(/^(\p{L}[\p{L} ]*?)\s+(-?[\d.]+,\d{2})/u);
+  if (!m || costo === null) return [];
+  const final = importe(m[2]);
+  if (final === null) return [];
+  return [{ idioma: m[1].trim(), tipo: 'porPasajero', valor: Number((final - costo).toFixed(2)) }];
+}
+
+/**
  * Ficha del servicio en el Backoffice nuevo (/services/services/{id}), solapa Tarifas: reemplaza
  * a la grilla de tarifas del servicio del WebAdmin. Cada tarifa tiene su casilla "Elegir"; con
  * tarifas elegidas aparecen "Extender elegidas" y "Borrar elegidas". Como en la habitacion, los
@@ -66,11 +80,15 @@ export class ServicioNuevoPage {
       await this.page.waitForTimeout(600);
     }
     return filas.map((f, i) => {
-      const costo = f['Costo por persona'] ?? '';
+      const textoDelCosto = f['Costo por persona'] ?? '';
+      const costo = importe(textoDelCosto.replace(/[A-Z]{3}/, ''));
+      // Desde el #101 (01/12) la marca "Extendida +N %" va dentro de la celda Vigencia: las fechas se toman sueltas.
+      const textoDeVigencia = f['Vigencia'] ?? '';
+      const fechas = textoDeVigencia.match(/\d{2}\/\d{2}\/\d{4}/g) ?? [];
       return {
-        modalidad: f['Modalidad'], vigencia: (f['Vigencia'] ?? '').replace(/\s*–\s*/, ' - '), pax: f['Pasajeros'],
-        moneda: costo.match(/[A-Z]{3}/)?.[0] ?? '', costo: importe(costo.replace(/[A-Z]{3}/, '')), extension: f['Extensión'] ?? '', fila: i,
-        recargos: leerRecargos(f['Recargos por idioma'] ?? ''),
+        modalidad: f['Modalidad'], vigencia: fechas.length >= 2 ? `${fechas[0]} - ${fechas[1]}` : textoDeVigencia.replace(/\s*–\s*/, ' - '), pax: f['Pasajeros'],
+        moneda: textoDelCosto.match(/[A-Z]{3}/)?.[0] ?? '', costo, extension: f['Extensión'] ?? textoDeVigencia.match(/Extendida[^\d]*[\d.,]+\s*%/)?.[0] ?? '', fila: i,
+        recargos: f['Recargos por idioma'] !== undefined ? leerRecargos(f['Recargos por idioma']) : leerIdiomas(f['Idiomas'] ?? '', costo),
       };
     });
   }

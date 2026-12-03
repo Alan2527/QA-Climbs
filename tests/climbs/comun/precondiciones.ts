@@ -48,7 +48,7 @@ export async function reservarServicioEnElPortalNuevo(page: Page, sello: string,
     await expect(portal.bloqueDeModalidad(SERVICIO_DE_REGRESION.modalidad),
       `La ficha tiene que ofrecer la modalidad ${SERVICIO_DE_REGRESION.modalidad} para el ${formatearFecha(fecha)}`).toBeVisible();
     if (conIdioma) {
-      const idioma = page.locator('main').getByRole('combobox', { name: 'Idioma del servicio' });
+      const idioma = portal.idiomaDeLaModalidad(SERVICIO_DE_REGRESION.modalidad);
       await expect(idioma, 'La ficha tiene que mostrar el selector "Idioma del servicio"').toBeVisible();
       const opciones = (await idioma.locator('option').allInnerTexts()).map((t) => t.trim());
       const ingles = opciones.find((o) => /^(English|Ingl[eé]s)$/i.test(o));

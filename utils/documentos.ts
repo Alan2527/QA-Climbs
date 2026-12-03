@@ -390,7 +390,15 @@ export function patronDeImporte(n: number): string {
 /** Todos los importes que aparecen escritos en el documento, como numeros. */
 export function importesDelDocumento(doc: Documento | string): number[] {
   const texto = typeof doc === 'string' ? doc : doc.texto;
-  return (texto.match(/-?\d[\d.,]*\d|-?\d/g) ?? []).map(numeroLeido).filter((n): n is number => n !== null);
+  const salida: number[] = [];
+  for (const crudo of texto.match(/-?\d[\d.,]*\d|-?\d/g) ?? []) {
+    const n = numeroLeido(crudo);
+    if (n !== null) salida.push(n);
+    // "106,000" o "106.000" con un solo separador y tres cifras despues es ambiguo: la carta de la app
+    // nueva escribe 106 asi (tres decimales). Se suman las dos lecturas.
+    if (/^-?\d{1,3}[.,]\d{3}$/.test(crudo)) salida.push(Number(crudo.replace(',', '.')));
+  }
+  return salida;
 }
 
 /**

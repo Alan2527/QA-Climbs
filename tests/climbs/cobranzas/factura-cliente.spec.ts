@@ -125,13 +125,13 @@ test.describe('Cobranzas', () => {
       const vista = page.getByRole('dialog').filter({ has: page.getByRole('button', { name: 'Descargar PDF', exact: true }) });
       await expect(vista, 'La carta tiene que abrirse para imprimir o descargar').toBeVisible({ timeout: 60_000 });
       const carta = await bajarPdfDeLaVistaPrevia(page, vista, 'Carta de cobranza');
+      // La carta resume los conceptos en "Servicios para sus pasajeros segun relacion adjunta": no lista
+      // cada servicio. El numero va sin la letra del tipo ("CC" queda aparte).
       exigirEnDocumento(carta, 'Carta de cobranza', {
-        'el numero del comprobante': comprobante,
+        'el numero del comprobante': comprobante.replace(/^[A-Z]+/, ''),
         'el codigo del file': pre.fileCode,
         'el cliente': pre.cliente,
         'el pasajero': pre.apellidoDelPax,
-        'el servicio': 'Tigre y Delta',
-        'el Adicional Idioma': 'Adicional Idioma',
       });
       exigirImporteEnDocumento(carta, 'Carta de cobranza', 'el total del comprobante', totalDelComprobante);
       await vista.getByRole('button', { name: /^(Cerrar|Close|Cancelar)$/ }).first().click();

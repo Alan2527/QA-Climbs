@@ -67,7 +67,7 @@ test.describe('Reservas — multiidioma', () => {
         // markup propio de la agencia. Es la venta que queda en el file: techo(costo con recargo /
         // cotizacion) por pasajero, por los pasajeros.
         netoEsperado = precioConIdioma(tarifa!, IDIOMA_CON_RECARGO, 1, pax)! * pax;
-        const idiomaDelServicio = page.locator('main').getByRole('combobox', { name: 'Idioma del servicio' });
+        const idiomaDelServicio = portal.idiomaDeLaModalidad(modalidad);
         await idiomaDelServicio.selectOption({ label: IDIOMA_CON_RECARGO });
         await portal.elegirPasajeros(modalidad, pax);
         // La ficha recalcula por API: se lee el total cuando deja de cambiar.

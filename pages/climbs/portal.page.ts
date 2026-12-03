@@ -201,8 +201,22 @@ export class PortalNuevoPage {
     return (await total.innerText()).trim();
   }
 
+  /**
+   * "Idioma del servicio" de una modalidad. Desde el #101 (01/12) cada tarjeta tiene el suyo
+   * ("Idioma del servicio · Regular"), arranca en "Elija el idioma" y sin idioma no deja agregar.
+   */
+  idiomaDeLaModalidad(modalidad: string): Locator {
+    return this.page.locator('main').getByRole('combobox', { name: `Idioma del servicio · ${modalidad}`, exact: true });
+  }
+
   async agregarAlCarrito(modalidad: string, pasajeros: number) {
     await this.elegirPasajeros(modalidad, pasajeros);
+    // Si la tarjeta pide idioma y no se eligio ninguno, se elige el idioma base, como haria la agencia.
+    const idioma = this.idiomaDeLaModalidad(modalidad);
+    if (await idioma.isVisible().catch(() => false) && !(await idioma.inputValue())) {
+      await idioma.selectOption({ label: 'Español' });
+      await this.page.waitForLoadState('networkidle').catch(() => {});
+    }
     await this.page.getByRole('button', { name: 'Agregar al carrito' }).click();
     await expect(this.page.getByRole('status').filter({ hasText: /Se agregó \d+ ítem al carrito/ }).first(),
       'Agregar al carrito tiene que confirmar').toBeVisible();

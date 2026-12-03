@@ -6,7 +6,7 @@ import { BackOfficePage } from '../../pages/backoffice.page';
 import { FacturaProveedorPage } from '../../pages/factura-proveedor.page';
 import { OrdenDePagoPage } from '../../pages/orden-de-pago.page';
 import { FacturaClientePage } from '../../pages/factura-cliente.page';
-import { leerPdfDelModalDelBO, cerrarModalDelBO, exigirEnDocumento, exigirPatronEnDocumento, patronDeImporte } from '../../utils/documentos';
+import { leerPdfDelModalDelBO, cerrarModalDelBO, exigirEnDocumento, exigirImporteEnDocumento } from '../../utils/documentos';
 import { OrdenDeCobroPage } from '../../pages/orden-de-cobro.page';
 import { CajaDiariaPage } from '../../pages/caja-diaria.page';
 import {
@@ -291,18 +291,19 @@ test.describe('Cobranzas', () => {
       // Se abre lo que imprime la persona y se compara con el comprobante guardado (regla 11 de la skill).
       const fila = factura.filaEmitida(digitosDelFile);
       await fila.getByRole('button', { name: 'Acciones' }).click();
-      await fila.locator('a.print-pdf').click();
+      // El menu de Acciones se abre fuera de la fila: se toma el "Imprimir" visible.
+      await page.locator('a.print-pdf:visible').first().click();
       const carta = await leerPdfDelModalDelBO(page, 'Carta de cobranza', { modal: '#modalPrintInvoicing', marco: '#ifrmPrint' });
+      // La carta resume los conceptos en "Servicios para sus pasajeros segun relacion adjunta": no lista
+      // cada servicio. El numero va sin la letra del tipo ("CC" queda aparte).
       exigirEnDocumento(carta, 'Carta de cobranza', {
-        'el numero del comprobante': comprobante,
+        'el numero del comprobante': comprobante.replace(/^[A-Z]+/, ''),
         'el codigo del file': precondicion.fileCode,
         'el cliente': precondicion.cliente,
         'el pasajero': precondicion.apellidoDelPax,
-        'el servicio': 'Tigre y Delta',
-        'el Adicional Idioma': 'Adicional Idioma',
       });
-      exigirPatronEnDocumento(carta, 'Carta de cobranza', `el total ${totalDelComprobante.moneda} ${totalDelComprobante.valor}`,
-        new RegExp(patronDeImporte(totalDelComprobante.valor as number)));
+      exigirImporteEnDocumento(carta, 'Carta de cobranza', `el total ${totalDelComprobante.moneda} ${totalDelComprobante.valor}`,
+        totalDelComprobante.valor as number);
       await cerrarModalDelBO(page, '#modalPrintInvoicing');
     });
   });

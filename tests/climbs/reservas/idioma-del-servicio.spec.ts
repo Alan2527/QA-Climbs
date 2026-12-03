@@ -38,7 +38,7 @@ test.describe('Idioma del servicio: de la ficha al carrito', () => {
   test('Cena Show: el idioma y el recargo de la ficha llegan iguales al carrito', async ({ page }) => {
     test.setTimeout(600_000);
     const portal = new PortalNuevoPage(page);
-    const idioma = page.locator('main').getByRole('combobox', { name: 'Idioma del servicio' });
+    const idioma = portal.idiomaDeLaModalidad(MODALIDAD);
     const f = { pax: 2, precioBase: 0, precioRecargo: 0, totalBase: '', totalRecargo: '', totalBaseOtraVez: '' };
 
     const elegirIdioma = async (nombre: string) => {
