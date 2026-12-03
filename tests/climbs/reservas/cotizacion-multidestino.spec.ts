@@ -125,12 +125,8 @@ test.describe('Cotizacion de multidestino', () => {
       const enEspanol = await precioDeLaCena();
       const totalEspanol = importe((await ct.opcionesDeCotizacion()).total);
 
-      const combo = filaDeLaCena().getByRole('combobox', { name: 'Idioma', exact: true });
-      await expect(combo, 'La fila de la Cena Show tiene que tener el combo Idioma').toBeVisible();
-      const opciones = (await combo.locator('option').allInnerTexts()).map((o) => o.trim());
-      const ingles = opciones.find((o) => /^(English|Ingl[eé]s)$/i.test(o));
-      expect(ingles, `El combo Idioma tiene que ofrecer English. Ofrece: ${opciones.join(', ')}`).toBeDefined();
-      await combo.selectOption({ label: ingles! });
+      const { opciones, elegida: ingles } = await mod.elegirIdiomaDeLaFila(filaDeLaCena(), /^(English|Ingl[eé]s)$/i);
+      expect(ingles, `El selector Idioma de la Cena Show tiene que ofrecer English. Ofrece: ${opciones.join(', ')}`).toBeDefined();
       await expect.poll(async () => (await precioDeLaCena()).importe, { message: 'La fila tiene que recalcular el precio al elegir English', timeout: 60_000 })
         .not.toBe(enEspanol.importe);
       await page.waitForLoadState('networkidle');

@@ -486,12 +486,8 @@ export async function armarCircuitoYEmitir(page: Page, opciones: {
       const precio = async () => (await mod.itemsDelDestino('Buenos Aires', 'Servicios')).filter((i) => new RegExp(idioma.item, 'i').test(i.nombre)).at(-1)?.importe ?? null;
       const enEspanol = await precio();
       const totalAntes = importes['itinerario (total)'].valor;
-      const combo = fila.getByRole('combobox', { name: 'Idioma', exact: true });
-      await expect(combo, `La fila de ${idioma.item} tiene que tener el combo Idioma`).toBeVisible();
-      const opcionesDelCombo = (await combo.locator('option').allInnerTexts()).map((o) => o.trim());
-      const ingles = opcionesDelCombo.find((o) => /^(English|Ingl[eé]s)$/i.test(o));
-      expect(ingles, `El combo Idioma tiene que ofrecer English. Ofrece: ${opcionesDelCombo.join(', ')}`).toBeDefined();
-      await combo.selectOption({ label: ingles! });
+      const { opciones: opcionesDelCombo, elegida: ingles } = await mod.elegirIdiomaDeLaFila(fila, /^(English|Ingl[eé]s)$/i);
+      expect(ingles, `El selector Idioma de ${idioma.item} tiene que ofrecer English. Ofrece: ${opcionesDelCombo.join(', ')}`).toBeDefined();
       await expect.poll(precio, { message: 'La fila tiene que recalcular el precio al elegir English', timeout: 60_000 }).not.toBe(enEspanol);
       await page.waitForLoadState('networkidle');
       const enIngles = await precio();

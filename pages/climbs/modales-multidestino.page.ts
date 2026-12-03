@@ -120,11 +120,37 @@ export class ModalesMultidestinoPage {
     return this.modalDeServicios.getByRole('article').filter({ has: this.page.locator('strong', { hasText: new RegExp(`^${nombre}$`) }) }).first();
   }
 
-  async elegirServicio(nombre: string, modalidad: 'Regular' | 'Privado') {
+  async elegirServicio(nombre: string, modalidad: 'Regular' | 'Privado', idioma: RegExp = /^(Español|Spanish)$/i) {
+    // T-101 (01/12): con idiomas, la modalidad no se elige hasta elegir el idioma (no hay uno por defecto).
+    const idiomas = this.tarjeta(nombre).getByRole('group', { name: /^(Idiomas|Languages)$/ });
+    if (await idiomas.count() && !(await idiomas.locator('button[aria-pressed="true"]').count())) {
+      const botones = idiomas.getByRole('button');
+      const textos = (await botones.allInnerTexts()).map((t) => t.trim());
+      const i = textos.findIndex((t) => idioma.test(t));
+      await botones.nth(i >= 0 ? i : 0).click();
+      await expect(idiomas.locator('button[aria-pressed="true"]'), 'Tiene que quedar elegido el idioma del servicio').toHaveCount(1);
+    }
     const boton = this.tarjeta(nombre).getByRole('button', { name: new RegExp(`^${modalidad}`) });
     await boton.click();
     await expect(boton, `Tiene que quedar elegida la modalidad ${modalidad}`).toHaveAttribute('aria-pressed', 'true');
     await expect(this.pie(this.modalDeServicios), 'El pie tiene que contar el servicio elegido').toContainText(/1 seleccionado|Agregar \(1\)/);
+  }
+
+  /**
+   * El idioma de una fila del itinerario: desde la T-101 es una pildora (boton "Idioma" que abre una lista), no un combo.
+   * Devuelve las opciones y elige la primera que coincide.
+   */
+  async elegirIdiomaDeLaFila(fila: Locator, idioma: RegExp): Promise<{ opciones: string[]; elegida?: string }> {
+    const boton = fila.getByRole('button', { name: 'Idioma', exact: true });
+    await expect(boton, 'La fila tiene que tener el selector Idioma').toBeVisible();
+    await boton.click();
+    const lista = fila.getByRole('listbox', { name: 'Idioma', exact: true });
+    await expect(lista, 'El selector Idioma tiene que abrir la lista de idiomas').toBeVisible();
+    const opciones = (await lista.getByRole('option').allInnerTexts()).map((o) => o.trim());
+    const elegida = opciones.find((o) => idioma.test(o));
+    if (elegida) await lista.getByRole('option', { name: elegida, exact: true }).click();
+    else await boton.click();
+    return { opciones, elegida };
   }
 
   /** El pie del modal (<footer>): el boton "Agregar (n)". */
