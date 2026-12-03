@@ -41,12 +41,48 @@ export async function textoDeDocx(contenido: Buffer): Promise<string> {
   return value;
 }
 
+/** Lectura minima de un .xlsx (hojas, filas y valores, con los textos compartidos) sin exceljs. */
+async function textoDeXlsxCrudo(contenido: Buffer): Promise<string> {
+  const mod: any = await import('jszip');
+  const JSZip = mod.loadAsync ? mod : mod.default;
+  const zip = await JSZip.loadAsync(contenido);
+  const decodificar = (t: string) => t.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, '&');
+  const compartidos: string[] = [];
+  const sst = await zip.file('xl/sharedStrings.xml')?.async('string');
+  for (const si of sst?.match(/<si>[\s\S]*?<\/si>/g) ?? []) {
+    compartidos.push(decodificar((si.match(/<t[^>]*>([\s\S]*?)<\/t>/g) ?? []).map((t: string) => t.replace(/<[^>]+>/g, '')).join('')));
+  }
+  const renglones: string[] = [];
+  const hojas = Object.keys(zip.files).filter((n) => /^xl\/worksheets\/sheet\d+\.xml$/.test(n)).sort();
+  for (const nombre of hojas) {
+    renglones.push(`[${nombre.replace(/^.*\//, '').replace('.xml', '')}]`);
+    const xml = await zip.file(nombre)!.async('string');
+    for (const fila of xml.match(/<row[\s\S]*?<\/row>/g) ?? []) {
+      const celdas = (fila.match(/<c [^>]*?(?:\/>|>[\s\S]*?<\/c>)/g) ?? []).map((c: string) => {
+        const tipo = c.match(/ t="([^"]+)"/)?.[1];
+        const v = c.match(/<v>([\s\S]*?)<\/v>/)?.[1];
+        if (tipo === 's' && v !== undefined) return compartidos[Number(v)] ?? '';
+        if (tipo === 'inlineStr') return decodificar((c.match(/<t[^>]*>([\s\S]*?)<\/t>/)?.[1]) ?? '');
+        if (v === undefined) return '';
+        return tipo === 'str' || tipo === 'b' || isNaN(Number(v)) ? decodificar(v) : numeroConFormato(Number(v));
+      });
+      renglones.push(celdas.join(' | '));
+    }
+  }
+  return renglones.join('\n');
+}
+
 /** Texto de un Excel (.xlsx): una fila por renglon, las celdas separadas por " | ". */
 export async function textoDeXlsx(contenido: Buffer): Promise<string> {
   const mod: any = await import('exceljs');
   const ExcelJS = mod.Workbook ? mod : mod.default;
   const libro = new ExcelJS.Workbook();
-  await libro.xlsx.load(contenido as any);
+  try {
+    await libro.xlsx.load(contenido as any);
+  } catch {
+    // Algunos Excel del BO viejo (datatables) traen celdas combinadas que exceljs no abre: se leen a mano.
+    return textoDeXlsxCrudo(contenido);
+  }
   const renglones: string[] = [];
   libro.eachSheet((hoja: any) => {
     renglones.push(`[${hoja.name}]`);
@@ -394,6 +430,12 @@ export function importesDelDocumento(doc: Documento | string): number[] {
   for (const crudo of texto.match(/-?\d[\d.,]*\d|-?\d/g) ?? []) {
     const n = numeroLeido(crudo);
     if (n !== null) salida.push(n);
+    // Los PDF del BO viejo dibujan cada texto dos veces (negrita simulada): "24.60024.600" son dos 24.600.
+    const mitad = crudo.length / 2;
+    if (crudo.length % 2 === 0 && crudo.slice(0, mitad) === crudo.slice(mitad)) {
+      const m = numeroLeido(crudo.slice(0, mitad));
+      if (m !== null) salida.push(m);
+    }
     // "106,000" o "106.000" con un solo separador y tres cifras despues es ambiguo: la carta de la app
     // nueva escribe 106 asi (tres decimales). Se suman las dos lecturas.
     if (/^-?\d{1,3}[.,]\d{3}$/.test(crudo)) salida.push(Number(crudo.replace(',', '.')));
@@ -412,12 +454,31 @@ export function exigirImporteEnDocumento(doc: Documento | string, etiqueta: stri
     return;
   }
   const encontrados = importesDelDocumento(doc);
-  const esta = encontrados.some((n) => Math.abs(Math.abs(n) - Math.abs(valor)) <= tolerancia);
+  let esta = encontrados.some((n) => Math.abs(Math.abs(n) - Math.abs(valor)) <= tolerancia);
+  if (!esta) {
+    // unpdf mete espacios dentro de los numeros de algunos PDF ("2 4 .6 0 0"): se busca el importe
+    // escrito en sus formas habituales dentro del texto sin espacios.
+    const plano = (typeof doc === 'string' ? doc : doc.texto).replace(/\s+/g, '');
+    const v = Math.abs(valor);
+    const conMiles = (n: number, miles: string, dec: string, decimales: number) => {
+      const [e, d] = n.toFixed(decimales).split('.');
+      return e.replace(/\B(?=(\d{3})+(?!\d))/g, miles) + (d ? dec + d : '');
+    };
+    const formas = new Set([
+      conMiles(v, '.', ',', 0), conMiles(v, '.', ',', 2), conMiles(v, ',', '.', 2), conMiles(v, '', ',', 2), conMiles(v, '', '.', 2),
+    ]);
+    if (Number.isInteger(v)) formas.add(String(v));
+    esta = [...formas].some((f) => new RegExp(`(?<![\\d.,])${f.replace(/[.,]/g, (c) => '\\' + c)}(?![\\d]|[.,]\\d{1,2}(?!\\d))`).test(plano)
+      || plano.includes(f + f));
+  }
   expect.soft(esta, `${etiqueta}: el documento tiene que traer ${que} = ${valor}`).toBe(true);
 }
 
-/** Un numero crudo de planilla escrito con punto de miles y coma decimal (1234.567 -> "1.234,567"). */
+/**
+ * Un numero crudo de planilla con coma decimal y sin separador de miles (1234.567 -> "1234,567"):
+ * asi un ID o un numero de file (31302) se busca tal como se ve en la pantalla.
+ */
 function numeroConFormato(n: number): string {
   if (!Number.isFinite(n)) return String(n);
-  return n.toLocaleString('es-AR', { maximumFractionDigits: 6, useGrouping: true });
+  return n.toLocaleString('es-AR', { maximumFractionDigits: 6, useGrouping: false });
 }

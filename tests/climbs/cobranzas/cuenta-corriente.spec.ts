@@ -143,7 +143,8 @@ test.describe('Cobranzas — cuenta corriente del cliente y del proveedor', () =
       const vista = p.getByRole('dialog').filter({ has: p.getByRole('button', { name: 'Descargar PDF', exact: true }) });
       await expect(vista, 'Imprimir tiene que abrir la cuenta para imprimir o descargar').toBeVisible({ timeout: 60_000 });
       const pdf = await bajarPdfDeLaVistaPrevia(p, vista, 'Cuenta del cliente en PDF');
-      exigirEnDocumento(pdf, 'Cuenta del cliente en PDF', { 'el cliente': base.cliente });
+      // El resumen lleva el nombre comercial ("AMV - MULTIVIAJES ARGENTINA"), no la razon social: sin "SRL" / "SA".
+      exigirEnDocumento(pdf, 'Cuenta del cliente en PDF', { 'el cliente': base.cliente.replace(/\s+(S\.?R\.?L\.?|S\.?A\.?)$/i, '') });
       exigirPatronEnDocumento(pdf, 'Cuenta del cliente en PDF', `la carta ${carta.comprobante}`, codigoFlexible(carta.comprobante));
       exigirPatronEnDocumento(pdf, 'Cuenta del cliente en PDF', `la orden de cobro ${ordenDeCobro}`, codigoFlexible(ordenDeCobro));
       exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Debe total', t['Debe']);
@@ -157,7 +158,8 @@ test.describe('Cobranzas — cuenta corriente del cliente y del proveedor', () =
       const p = cliente.page;
       const [descarga] = await Promise.all([
         p.waitForEvent('download', { timeout: 120_000 }),
-        p.getByRole('button', { name: 'Exportar a Excel', exact: true }).first().click(),
+        // En la cuenta del cliente el boton dice "Excel" (customerAccountTexts.ts); en la del proveedor, "Exportar a Excel".
+        p.getByRole('button', { name: /^(Excel|Exportar a Excel)$/ }).first().click(),
       ]);
       const xls = await leerDescarga(descarga, 'xls', 'Excel de la cuenta del cliente');
       const renglon = (codigo: string) => xls.lineas.find((l) => codigoFlexible(codigo).test(l)) ?? '';

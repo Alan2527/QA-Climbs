@@ -330,7 +330,8 @@ test.describe('Cobranzas — cuenta corriente del cliente y del proveedor', () =
       const t = await cuenta.totalesDelCliente();
       await page.locator('#lnkPrint').click();
       const pdf = await leerPdfDelModalDelBO(page, 'Cuenta del cliente en PDF');
-      const comprobantes: Record<string, string> = { 'el cliente': base.cliente };
+      // El resumen lleva el nombre comercial ("AMV - MULTIVIAJES ARGENTINA"), no la razon social: sin "SRL" / "SA".
+      const comprobantes: Record<string, string> = { 'el cliente': base.cliente.replace(/\s+(S\.?R\.?L\.?|S\.?A\.?)$/i, '') };
       for (const f of filas) if (f[1]) comprobantes[`el comprobante ${f[1]}`] = f[1];
       exigirEnDocumento(pdf, 'Cuenta del cliente en PDF', comprobantes);
       exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Debe total', numero(t[0]));

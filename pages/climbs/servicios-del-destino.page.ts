@@ -141,7 +141,13 @@ export class ServiciosDelDestinoPage {
   }
 
   /** "Agregar" del resultado: suma la fila y avisa. El buscador queda abierto y se cierra. */
-  async agregar(r: ResultadoDelBuscador) {
+  async agregar(r: ResultadoDelBuscador, idioma = 'Español') {
+    // Desde el #101 (01/12) la fila pide el idioma ("Elija el idioma") y sin el no deja agregar.
+    const combo = r.fila.getByRole('combobox');
+    if (await combo.count() && await combo.first().isVisible().catch(() => false)) {
+      const actual = await combo.first().evaluate((s: HTMLSelectElement) => s.options[s.selectedIndex]?.text.trim() ?? '').catch(() => '');
+      if (!actual || /^Elija/i.test(actual)) await combo.first().selectOption({ label: idioma });
+    }
     await r.fila.getByRole('button', { name: 'Agregar', exact: true }).click();
     await expect(this.page.getByText('Se agregó correctamente el servicio').first(), 'Agregar tiene que confirmar el servicio').toBeVisible({ timeout: 30_000 });
     await this.buscador.getByRole('button', { name: 'Cerrar' }).last().click();
