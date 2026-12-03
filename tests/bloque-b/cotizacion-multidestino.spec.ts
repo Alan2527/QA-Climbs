@@ -9,6 +9,7 @@ import {
 import { importeDelPortal, serviciosDelItinerario } from './reservas-comun';
 import { fechaDelPaquete } from '../climbs/reservas/reservas-comun';
 import candidatos from '../../data/candidatos.json';
+import { leerDescarga, exigirEnDocumento, resumenDeCotizacion, exigirQueElResumenSume, exigirResumenEnDocumento } from '../../utils/documentos';
 import { conBackofficeNuevo, exigirServiciosDelCircuito, exigirHotelesDelCircuito, costosDelServicio, tarifaVigente, precioEsperado } from '../../utils/markups';
 
 const CENA = candidatos.tarifario.cenaShow;
@@ -90,6 +91,7 @@ test.describe('Cotizacion de multidestino', () => {
     let totalComoSeVe = '';
     let quoteId = '';
     let importesArmados: string[] = [];
+    let lineasArmadas: string[] = [];
     // Como en circuitos: en diciembre el traslado del paquete no opera y el Park Hyatt no tiene tarifa en las fiestas.
     const fecha = fechaDelPaquete();
 
@@ -102,6 +104,7 @@ test.describe('Cotizacion de multidestino', () => {
       total = t.total;
       totalComoSeVe = t.texto;
       importesArmados = importesDe(t.lineas);
+      lineasArmadas = t.lineas;
       await adjuntarTexto('Resumen del itinerario armado', t.lineas.join('\n'));
       expect(total.valor, 'El itinerario tiene que tener un total para cotizar').toBeGreaterThan(0);
     });
@@ -183,6 +186,7 @@ test.describe('Cotizacion de multidestino', () => {
       total = t.total;
       totalComoSeVe = t.texto;
       importesArmados = importesDe(t.lineas);
+      lineasArmadas = t.lineas;
       await adjuntarTexto('Resumen del itinerario con la Cena en English', t.lineas.join('\n'));
     });
 
@@ -230,20 +234,29 @@ test.describe('Cotizacion de multidestino', () => {
       });
     });
 
-    await paso(page, 'El PDF y el Word de la cotizacion se descargan', async () => {
-      for (const [boton, extension, firma] of [['lnkPdf', 'pdf', '%PDF'], ['lnkWord', 'docx', 'PK']] as const) {
+    await paso(page, 'El PDF y el Word de la cotizacion traen el viaje y el resumen de precios de la pantalla', async () => {
+      // Se abre cada archivo y se compara con el panel de la cotizacion (regla 11 de la skill:
+      // en la T-60 el Resumen de precios del PDF y del Word salia vacio o sin sumar).
+      const resumen = resumenDeCotizacion(lineasArmadas);
+      await adjuntarTexto('Resumen de precios de la pantalla', JSON.stringify(resumen, null, 2));
+      exigirQueElResumenSume('Resumen de precios de la pantalla', resumen);
+      for (const [boton, extension] of [['lnkPdf', 'pdf'], ['lnkWord', 'docx']] as const) {
         const fila = await filaDelHistorial(page, datos.referencia);
         const [descarga] = await Promise.all([
           page.waitForEvent('download', { timeout: 180_000 }),
           fila.first().locator(`[id$='${boton}']`).click(),
         ]);
-        const ruta = await descarga.path();
-        const fs = await import('fs');
-        const contenido = fs.readFileSync(ruta!);
-        await adjuntarTexto(`Descarga ${extension}`, `${descarga.suggestedFilename()} (${contenido.length} bytes)`);
         expect(descarga.suggestedFilename(), `El ${extension} tiene que bajar con su extension`).toMatch(new RegExp(`\\.${extension}$`, 'i'));
-        expect(contenido.subarray(0, firma.length).toString('latin1'), `El archivo tiene que ser un ${extension} de verdad`).toBe(firma);
-        expect(contenido.length, `El ${extension} no puede venir vacio`).toBeGreaterThan(5_000);
+        const doc = await leerDescarga(descarga, extension, extension === 'pdf' ? 'PDF' : 'Word');
+        const etiqueta = extension === 'pdf' ? 'PDF de la cotizacion' : 'Word de la cotizacion';
+        exigirEnDocumento(doc, etiqueta, {
+          'el paquete': PAQUETE.nombre,
+          'la referencia': datos.referencia,
+          'el pasajero': datos.pasajero,
+          'los terminos': datos.terminos,
+          'la Cena Show agregada': CENA.nombre.replace(/^AUTO-QA NO TOCAR - /, ''),
+        });
+        exigirResumenEnDocumento(doc, etiqueta, resumen);
       }
     });
 

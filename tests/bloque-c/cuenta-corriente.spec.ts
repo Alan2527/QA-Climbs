@@ -6,6 +6,7 @@ import {
   paso, adjuntarTexto, esperarFinDeCarga, formatearFecha, reiniciarNumeracionDePasos, conResaltado,
   importeANumero, numeroDelFile,
 } from '../../utils/pasos';
+import { leerDescarga, leerPdfDelModalDelBO, cerrarModalDelBO, exigirEnDocumento, exigirImporteEnDocumento } from '../../utils/documentos';
 import { reservarServicioYGenerarFile, masDias, celdasDe } from './cobranzas-comun';
 import {
   armarFacturaAprobada, armarFacturaAlCliente, armarOrdenDePagoAprobada, armarOrdenDeCobroAprobada,
@@ -321,6 +322,39 @@ test.describe('Cobranzas — cuenta corriente del cliente y del proveedor', () =
         expect(Math.abs(numero(t[1]) - haber), 'El Haber total es la suma del Haber de los movimientos').toBeLessThanOrEqual(tolerancia);
         expect(Math.abs(numero(t[2]) - (debe - haber)), 'El Saldo total es el Debe menos el Haber').toBeLessThanOrEqual(tolerancia);
       });
+    });
+
+    // Lo que la persona imprime o baja de la cuenta tiene que ser lo de la grilla (regla 11 de la skill).
+    await paso(page, 'Imprimir la cuenta del cliente: el PDF trae sus movimientos y sus totales', async () => {
+      const filas = await cuenta.matrizDeFilas(cuenta.filasDeLaCuentaDelCliente());
+      const t = await cuenta.totalesDelCliente();
+      await page.locator('#lnkPrint').click();
+      const pdf = await leerPdfDelModalDelBO(page, 'Cuenta del cliente en PDF');
+      const comprobantes: Record<string, string> = { 'el cliente': base.cliente };
+      for (const f of filas) if (f[1]) comprobantes[`el comprobante ${f[1]}`] = f[1];
+      exigirEnDocumento(pdf, 'Cuenta del cliente en PDF', comprobantes);
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Debe total', numero(t[0]));
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Haber total', numero(t[1]));
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', 'el Saldo total', numero(t[2]));
+      exigirImporteEnDocumento(pdf, 'Cuenta del cliente en PDF', `el total de la carta ${codigoDeLaCarta}`, facturaCliente.total);
+      await cerrarModalDelBO(page);
+    });
+
+    await paso(page, 'Excel de la cuenta del cliente: trae cada movimiento de la grilla con su Debe y su Haber', async () => {
+      const filas = await cuenta.matrizDeFilas(cuenta.filasDeLaCuentaDelCliente());
+      const [descarga] = await Promise.all([
+        page.waitForEvent('download', { timeout: 120_000 }),
+        page.locator('.buttons-excel').first().click(),
+      ]);
+      const xls = await leerDescarga(descarga, 'xlsx', 'Excel de la cuenta del cliente');
+      for (const f of filas) {
+        if (!f[1]) continue;
+        const renglon = xls.lineas.find((l) => l.includes(f[1])) ?? '';
+        expect.soft(renglon, `Excel de la cuenta del cliente: tiene que traer el comprobante ${f[1]}`).not.toBe('');
+        if (!renglon) continue;
+        exigirImporteEnDocumento(renglon, 'Excel de la cuenta del cliente', `el Debe de ${f[1]}`, numero(f[5] ?? ''));
+        exigirImporteEnDocumento(renglon, 'Excel de la cuenta del cliente', `el Haber de ${f[1]}`, numero(f[6] ?? ''));
+      }
     });
 
     // --- 5. Cuenta corriente del proveedor ---

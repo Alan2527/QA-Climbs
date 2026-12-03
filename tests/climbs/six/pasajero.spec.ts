@@ -1,6 +1,7 @@
 import { test, expect, Page } from '@playwright/test';
 import { paso, adjuntarTexto, reiniciarNumeracionDePasos, conResaltado } from '../../../utils/pasos';
 import { usarApiNueva, link, prepararLinkDelSix, abrirLink, pasarBienvenida, escucharAutologin } from './six-comun';
+import { leerDescarga, exigirEnDocumento } from '../../../utils/documentos';
 import candidatos from '../../../data/candidatos.json';
 
 const X = candidatos.six;
@@ -134,11 +135,16 @@ test.describe('SIX — app del pasajero', () => {
       const d = await descarga;
       await adjuntarTexto('Errores de la app al pedir el voucher', errores.join(String.fromCharCode(10)) || 'ninguno');
       expect(d, `Al tocar Voucher tiene que descargarse el PDF. La app lanzo: ${errores.join(' | ') || 'ningun error'}`).not.toBeNull();
-      const fs = await import('fs');
-      const contenido = fs.readFileSync((await d!.path())!);
-      await adjuntarTexto('Voucher descargado', `${d!.suggestedFilename()} (${contenido.length} bytes)`);
       expect(d!.suggestedFilename(), 'El voucher se nombra con el codigo del file').toContain(X.fileCode);
-      expect(contenido.subarray(0, 4).toString('latin1'), 'Tiene que ser un PDF de verdad').toBe('%PDF');
+      const voucher = await leerDescarga(d!, 'pdf', 'Voucher');
+      // Lo que el pasajero presenta en destino tiene que ser lo de su viaje: lo mismo que
+      // le muestran el inicio y el itinerario de la app.
+      exigirEnDocumento(voucher, 'Voucher', {
+        'el codigo del file': X.fileCode,
+        'el pasajero': 'PasajeroSix',
+        'la excursion del file': SERVICIO,
+        'el hotel del file': HOTEL,
+      });
     });
   });
 

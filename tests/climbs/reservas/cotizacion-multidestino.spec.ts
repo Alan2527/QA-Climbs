@@ -1,10 +1,10 @@
 import { test, expect, Page, Locator } from '@playwright/test';
-import * as fs from 'fs';
 import { CircuitoNuevoPage } from '../../../pages/climbs/circuito.page';
 import { ModalesMultidestinoPage } from '../../../pages/climbs/modales-multidestino.page';
 import { paso, adjuntarTexto, reiniciarNumeracionDePasos, fechaDeBusqueda, conResaltado, formatearFecha } from '../../../utils/pasos';
 import { importe, Importe, fechaDelPaquete } from './reservas-comun';
 import candidatos from '../../../data/candidatos.json';
+import { leerDescarga, leerPaginaImpresa, exigirEnDocumento, resumenDeCotizacion, exigirQueElResumenSume, exigirResumenEnDocumento } from '../../../utils/documentos';
 import { conBackofficeNuevo, exigirServiciosDelCircuito, exigirHotelesDelCircuito, costosDelServicio, tarifaVigente, precioEsperado } from '../../../utils/markups';
 
 const CENA = candidatos.tarifario.cenaShow;
@@ -66,6 +66,7 @@ test.describe('Cotizacion de multidestino', () => {
     let totalComoSeVe = '';
     let quoteId = '';
     let importesArmados: string[] = [];
+    let lineasArmadas: string[] = [];
     const fecha = fechaDelPaquete();
 
     await paso(page, 'Armar el paquete y tomar el total del itinerario', async () => {
@@ -76,6 +77,7 @@ test.describe('Cotizacion de multidestino', () => {
       totalComoSeVe = opcion.total;
       total = importe(opcion.total);
       importesArmados = importesDe(opcion.lineas);
+      lineasArmadas = opcion.lineas;
       await adjuntarTexto('Resumen del itinerario armado', opcion.lineas.join('\n'));
       expect(total.valor, 'El itinerario tiene que tener un total para cotizar').toBeGreaterThan(0);
     });
@@ -157,6 +159,7 @@ test.describe('Cotizacion de multidestino', () => {
       totalComoSeVe = opcion.total;
       total = importe(opcion.total);
       importesArmados = importesDe(opcion.lineas);
+      lineasArmadas = opcion.lineas;
       await adjuntarTexto('Resumen del itinerario con la Cena en English', opcion.lineas.join('\n'));
     });
 
@@ -218,6 +221,23 @@ test.describe('Cotizacion de multidestino', () => {
       await expect(impresion.locator('body'), 'El documento para imprimir tiene que ser el de esta cotizacion').toContainText(datos.referencia, { timeout: 60_000 });
       const indicacion = (await impresion.locator('body').innerText()).match(/En el di[aá]logo de impresi[oó]n[^.]*\./)?.[0] ?? '';
       await adjuntarTexto('PDF', `Abre ${impresion.url()} — ${indicacion || '(sin indicacion)'}`);
+
+      // Se abre cada documento y se compara con el panel de la cotizacion (regla 11 de la skill:
+      // en la T-60 el Resumen de precios del PDF y del Word salia vacio o sin sumar).
+      const resumen = resumenDeCotizacion(lineasArmadas);
+      await adjuntarTexto('Resumen de precios de la pantalla', JSON.stringify(resumen, null, 2));
+      exigirQueElResumenSume('Resumen de precios de la pantalla', resumen);
+      const esperados = {
+        'el paquete': PAQUETE.corto,
+        'la referencia': datos.referencia,
+        'el pasajero': datos.pasajero,
+        'los terminos': datos.terminos,
+        'la Cena Show agregada': CENA.nombre.replace(/^AUTO-QA NO TOCAR - /, ''),
+      };
+      // El PDF es lo que sale de "Guardar como PDF" sobre esa pagina.
+      const pdf = await leerPaginaImpresa(impresion, 'PDF de la cotizacion');
+      exigirEnDocumento(pdf, 'PDF de la cotizacion', esperados);
+      exigirResumenEnDocumento(pdf, 'PDF de la cotizacion', resumen);
       if (ventana) await ventana.close();
 
       // El Word sigue siendo una descarga.
@@ -227,11 +247,10 @@ test.describe('Cotizacion de multidestino', () => {
         // Desde noviembre el Word es un boton (antes un link).
         filaWord.getByRole('link', { name: 'Descargar en Word' }).or(filaWord.getByRole('button', { name: 'Descargar en Word' })).first().click(),
       ]);
-      const contenido = fs.readFileSync((await descarga.path())!);
-      await adjuntarTexto('Descarga docx', `${descarga.suggestedFilename()} (${contenido.length} bytes)`);
       expect(descarga.suggestedFilename(), 'El Word tiene que bajar con su extension').toMatch(/\.docx$/i);
-      expect(contenido.subarray(0, 2).toString('latin1'), 'El archivo tiene que ser un docx de verdad').toBe('PK');
-      expect(contenido.length, 'El Word no puede venir vacio').toBeGreaterThan(5_000);
+      const word = await leerDescarga(descarga, 'docx', 'Word');
+      exigirEnDocumento(word, 'Word de la cotizacion', esperados);
+      exigirResumenEnDocumento(word, 'Word de la cotizacion', resumen);
     });
 
     await paso(page, 'Retomar la cotizacion: el itinerario conserva el total', async () => {

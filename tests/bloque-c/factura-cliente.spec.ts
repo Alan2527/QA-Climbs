@@ -6,6 +6,7 @@ import { BackOfficePage } from '../../pages/backoffice.page';
 import { FacturaProveedorPage } from '../../pages/factura-proveedor.page';
 import { OrdenDePagoPage } from '../../pages/orden-de-pago.page';
 import { FacturaClientePage } from '../../pages/factura-cliente.page';
+import { leerPdfDelModalDelBO, cerrarModalDelBO, exigirEnDocumento, exigirPatronEnDocumento, patronDeImporte } from '../../utils/documentos';
 import { OrdenDeCobroPage } from '../../pages/orden-de-cobro.page';
 import { CajaDiariaPage } from '../../pages/caja-diaria.page';
 import {
@@ -79,6 +80,7 @@ test.describe('Cobranzas', () => {
     // Total con el que queda armado el comprobante: se captura en la pantalla y
     // despues se exige identico en la bandeja de pendientes.
     let totalDelComprobante: { moneda: string; valor: number | null } = { moneda: '', valor: null };
+    let comprobante = '';
 
     await paso(page, 'Entrar a Facturacion y abrir un comprobante nuevo', async () => {
       await factura.irANuevoComprobante();
@@ -282,6 +284,26 @@ test.describe('Cobranzas', () => {
         `Comprobante: ${celdas[1] ?? '?'}`,
         `Total: ${totalDelComprobante.moneda} ${totalDelComprobante.valor}`,
       ].join(SALTO));
+      comprobante = celdas[1] ?? '';
+    });
+
+    await paso(page, 'Imprimir la carta desde Cartas emitidas: el documento trae el file, el cliente y el total', async () => {
+      // Se abre lo que imprime la persona y se compara con el comprobante guardado (regla 11 de la skill).
+      const fila = factura.filaEmitida(digitosDelFile);
+      await fila.getByRole('button', { name: 'Acciones' }).click();
+      await fila.locator('a.print-pdf').click();
+      const carta = await leerPdfDelModalDelBO(page, 'Carta de cobranza', { modal: '#modalPrintInvoicing', marco: '#ifrmPrint' });
+      exigirEnDocumento(carta, 'Carta de cobranza', {
+        'el numero del comprobante': comprobante,
+        'el codigo del file': precondicion.fileCode,
+        'el cliente': precondicion.cliente,
+        'el pasajero': precondicion.apellidoDelPax,
+        'el servicio': 'Tigre y Delta',
+        'el Adicional Idioma': 'Adicional Idioma',
+      });
+      exigirPatronEnDocumento(carta, 'Carta de cobranza', `el total ${totalDelComprobante.moneda} ${totalDelComprobante.valor}`,
+        new RegExp(patronDeImporte(totalDelComprobante.valor as number)));
+      await cerrarModalDelBO(page, '#modalPrintInvoicing');
     });
   });
 

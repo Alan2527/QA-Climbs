@@ -2,6 +2,7 @@ import { test, expect, Page, Locator } from '@playwright/test';
 import * as fs from 'fs';
 import { TarifarioNuevoPage, Tabla } from '../../../pages/climbs/tarifario.page';
 import { paso, adjuntarTexto, reiniciarNumeracionDePasos, alinearVigencias, sinSeparadorDeMiles, precioMostrado, importeANumero } from '../../../utils/pasos';
+import { leerDescarga, leerPaginaImpresa, exigirFichaEnDocumento, exigirPaqueteEnDocumento } from '../../../utils/documentos';
 import candidatos from '../../../data/candidatos.json';
 import lineaBase from '../../../data/importes-lineabase.json';
 import { conBackofficeNuevo, tarifasDelCrucero, exigirPreciosDelCrucero } from '../../../utils/markups';
@@ -330,6 +331,9 @@ test.describe('Tarifario', () => {
         await expect(ventana, 'Descargar PDF tiene que abrir la ficha del servicio para imprimir').toHaveURL(new RegExp(`/tariff/services/${cfg.id}/print`));
         await expect(ventana.locator('body'), 'La ficha para imprimir tiene que ser la de este servicio').toContainText(cfg.nombre, { timeout: 60_000 });
         await adjuntarTexto('PDF', `Abre ${ventana.url()}`);
+        // Lo que sale de "Guardar como PDF" se compara con la ficha de la base (regla 11 de la skill).
+        const doc = await leerPaginaImpresa(ventana, 'Ficha en PDF');
+        exigirFichaEnDocumento(doc, 'Ficha en PDF', cfg.nombre, ficha);
         await ventana.close();
       });
     }
@@ -368,6 +372,9 @@ test.describe('Tarifario', () => {
       expect(descarga.suggestedFilename(), 'El archivo descargado tiene que ser un .docx').toMatch(/\.docx$/i);
       expect(bytes, 'El archivo descargado tiene que tener contenido').toBeGreaterThan(0);
       expect(firma, 'El archivo descargado tiene que empezar con PK').toBe('PK');
+      // El archivo se abre y se compara con el paquete de la base (regla 11 de la skill).
+      const doc = await leerDescarga(descarga, 'docx', 'Word');
+      exigirPaqueteEnDocumento(doc, 'Word del tarifario', cfg);
     });
   }
 

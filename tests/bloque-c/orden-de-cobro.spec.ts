@@ -12,6 +12,7 @@ import {
   paso, adjuntarTexto, esperarFinDeCarga, formatearFecha, numeroDelFile,
   reiniciarNumeracionDePasos, conResaltado, importeANumero,
 } from '../../utils/pasos';
+import { leerPdfDelModalDelBO, cerrarModalDelBO, exigirEnDocumento, exigirPatronEnDocumento, patronDeImporte } from '../../utils/documentos';
 import {
   SALTO, CAJA_DE_REGRESION, importe, aFormatoBO, nombreDelMes, masDias, celdasDe,
   Precondicion, reservarServicioYGenerarFile,
@@ -369,6 +370,23 @@ test.describe('Cobranzas', () => {
           'La bandeja tiene que mostrar el monto con el que se cobro la orden')
           .toContain(totalDeLaOrden);
       });
+    });
+
+    await paso(page, 'Imprimir la orden desde la bandeja: el PDF trae la orden, el cliente y el monto', async () => {
+      // Se tilda la fila y se imprime, como la persona; el PDF se compara con la orden (regla 11 de la skill).
+      const codigo = `OC${idDeLaOrden.padStart(10, '0')}`;
+      const fila = orden.filaEnLaBandeja(codigo);
+      await fila.locator('input.cbx-chargeorder').check();
+      await page.locator("a[onclick*='createChargeOrderPDF']").first().click();
+      const pdf = await leerPdfDelModalDelBO(page, 'Orden impresa');
+      exigirEnDocumento(pdf, 'Orden impresa', {
+        'el numero de la orden': codigo,
+        'el cliente': precondicion.cliente,
+        'el detalle cargado': datos.detalle.slice(0, 40),
+        'el file cobrado': numeroDelFile(precondicion.fileCode),
+      });
+      exigirPatronEnDocumento(pdf, 'Orden impresa', `el monto ${totalDeLaOrden}`, new RegExp(patronDeImporte(totalDeLaOrden as number)));
+      await cerrarModalDelBO(page);
     });
   });
 

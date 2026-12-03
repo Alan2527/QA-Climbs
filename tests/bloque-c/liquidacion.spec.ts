@@ -5,6 +5,7 @@ import {
   paso, adjuntarTexto, reiniciarNumeracionDePasos, conResaltado,
 } from '../../utils/pasos';
 import { SALTO, reservarServicioYGenerarFile } from './cobranzas-comun';
+import { leerPdfDelModalDelBO, cerrarModalDelBO, exigirEnDocumento, exigirPatronEnDocumento } from '../../utils/documentos';
 
 /**
  * BLOQUE C — Liquidacion del file.
@@ -86,6 +87,22 @@ test.describe('Cobranzas — liquidacion', () => {
       });
     });
 
+    await paso(page, 'Guardar e Imprimir: el PDF trae el documento guardado', async () => {
+      // Se abre el PDF que muestra el visor y se compara con el file (regla 11 de la skill). Vuelve
+      // a guardar lo mismo que ya estaba guardado; el Regenerar que sigue lo borra.
+      await liquidacion.pagina.locator(liquidacion.btnGuardarEImprimir).click();
+      const pdf = await leerPdfDelModalDelBO(liquidacion.pagina, 'PDF de la liquidacion');
+      exigirEnDocumento(pdf, 'PDF de la liquidacion', {
+        'el codigo del file': pre.fileCode,
+        'el pasajero': pre.apellidoDelPax.toUpperCase(),
+        'el servicio': pre.servicio,
+        'lo que se agrego al documento': marca,
+      });
+      exigirPatronEnDocumento(pdf, 'PDF de la liquidacion', `el total neto = venta del file ${pre.ventaDelFile.valor}`,
+        new RegExp(`PRECIOTOTALNETO[A-Z]{3}${pre.ventaDelFile.valor}(?!\\d)`));
+      await cerrarModalDelBO(liquidacion.pagina);
+    });
+
     await paso(page, 'Regenerar: el documento se vuelve a armar desde el file y pierde la marca', async () => {
       await liquidacion.regenerar();
       const texto = await liquidacion.texto();
@@ -108,6 +125,40 @@ test.describe('Cobranzas — liquidacion', () => {
         await adjuntarTexto(`Documento en ${idioma}`, texto.slice(0, 3000));
         expect(texto, `En ${idioma} la liquidacion tiene que seguir trayendo el file`).toContain(pre.fileCode);
       }
+    });
+
+    // Los otros dos documentos que salen del file. Se abren y se comparan con el file
+    // (regla 11 de la skill): antes de esto ningun test los imprimia.
+    await paso(page, 'Vouchers: el PDF trae el file, el pasajero y el servicio', async () => {
+      await liquidacion.pagina.close();
+      await page.locator('#btnVoucher').click();
+      const modal = page.locator('#modalVoucher');
+      await expect(modal, 'Vouchers tiene que abrir la eleccion de servicios').toBeVisible({ timeout: 60_000 });
+      // Vienen todos tildados: se imprime como viene.
+      await modal.getByRole('link', { name: 'Imprimir', exact: true }).or(modal.locator("a[onclick*='createServicePDF']")).first().click();
+      const pdf = await leerPdfDelModalDelBO(page, 'Voucher del file');
+      exigirEnDocumento(pdf, 'Voucher del file', {
+        'el codigo del file': pre.fileCode,
+        'el pasajero': pre.apellidoDelPax.toUpperCase(),
+        'el servicio': pre.servicio,
+      });
+      await cerrarModalDelBO(page);
+    });
+
+    await paso(page, 'Hoja de Guia: el PDF trae el file, el pasajero y el servicio', async () => {
+      const [hoja] = await Promise.all([
+        page.context().waitForEvent('page', { timeout: 60_000 }),
+        page.locator("a[href*='booking/files/roadmap/']").first().click(),
+      ]);
+      await hoja.waitForLoadState('domcontentloaded');
+      await hoja.locator('#btnPrintRoadmap').click();
+      const pdf = await leerPdfDelModalDelBO(hoja, 'Hoja de Guia');
+      exigirEnDocumento(pdf, 'Hoja de Guia', {
+        'el codigo del file': pre.fileCode,
+        'el pasajero': pre.apellidoDelPax.toUpperCase(),
+        'el servicio': pre.servicio,
+      });
+      await hoja.close();
     });
   });
 
