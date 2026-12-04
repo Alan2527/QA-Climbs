@@ -164,6 +164,8 @@ export default defineConfig({
       testDir: './tests/six',
       retries: process.env.CI ? 1 : 0,
       use: { ...devices['Pixel 7'], storageState: { cookies: [], origins: [] }, trace: 'off' },
+      // El link vigente se pide al Rooming de la app nueva (T-171): hace falta su sesion.
+      dependencies: ['App nueva - Login'],
     },
     {
       name: 'Climbs - Bloque C: Cobranzas',
@@ -255,6 +257,7 @@ export default defineConfig({
       testDir: './tests/climbs/six',
       retries: process.env.CI ? 1 : 0,
       use: { ...devices['Pixel 7'], baseURL: URL_APP_NUEVA, storageState: { cookies: [], origins: [] }, trace: 'off' },
+      dependencies: ['App nueva - Login'],
     },
   ],
 });

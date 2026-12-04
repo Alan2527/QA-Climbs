@@ -20,6 +20,30 @@ import candidatos from '../data/candidatos.json';
 
 const FORMA = /^https:\/\/[^/]+\/autologin\?token=.+/;
 const PASAJERO = candidatos.six.pasajeroAppId;
+const FILE = candidatos.six.fileId;
+const SESION_APP_NUEVA = 'playwright/.auth/app-nueva.json';
+
+/**
+ * Desde la T-171 (SIX publicado el 30/11/2026) la app del pasajero le pide todo a la API de Climbs
+ * (climbs-qa/api/wholesale), que solo acepta los links que firma ella. El del BO viejo esta firmado
+ * para la API vieja: la nueva responde vacio y la app vuelve al login. Por eso el link se pide
+ * primero al Rooming de la app nueva (GET /api/files/files/{file}/rooming/six/{pasajero}, la misma
+ * consulta del modal SIX; solo lee, no renueva la clave), con la sesion de 'App nueva - Login'.
+ */
+async function pedirALaAppNueva(browser: Browser): Promise<string> {
+  const base = process.env.CLIMBS_URL ?? 'https://climbs-qa.amv.travel';
+  const contexto = await browser.newContext({ baseURL: base, storageState: SESION_APP_NUEVA, isMobile: false, hasTouch: false });
+  try {
+    const x = await contexto.request.get(`/api/files/files/${FILE}/rooming/six/${PASAJERO}`, { timeout: 90_000 });
+    const j = await x.json().catch(() => null);
+    const url = (j?.autologinUrl as string) || '';
+    if (!x.ok() || !url) throw new Error(`la app nueva no devolvio el link (HTTP ${x.status()}${j?.autologinError ? `: ${j.autologinError}` : ''})`);
+    if (!FORMA.test(url)) throw new Error('la app nueva devolvio un link con otra forma que https://.../autologin?token=...');
+    return url;
+  } finally {
+    await contexto.close();
+  }
+}
 
 let enCurso: Promise<string> | undefined;
 let vigente: string | undefined;
@@ -61,7 +85,9 @@ async function pedirAlBackOffice(browser: Browser): Promise<string> {
 /** Deja listo el link vigente para linkDelSix(). Va en el beforeAll de cada spec del SIX; una vez por proceso. */
 export async function prepararLinkDelSix(browser: Browser): Promise<void> {
   if (vigente) return;
-  enCurso ??= pedirAlBackOffice(browser).catch((e: Error) => {
+  enCurso ??= pedirALaAppNueva(browser).catch((nueva: Error) => pedirAlBackOffice(browser).catch((viejo: Error) => {
+    throw new Error(`${nueva.message}; ${viejo.message}`);
+  })).catch((e: Error) => {
     enCurso = undefined;
     const respaldo = process.env.AMV_SIX_AUTOLOGIN_URL;
     if (respaldo && FORMA.test(respaldo)) {
