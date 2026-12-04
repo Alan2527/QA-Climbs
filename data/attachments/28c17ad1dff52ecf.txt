@@ -1,0 +1,4 @@
+totales: 1500 | 2000
+tarifa de menor: 500
+freeMaxAge: 0
+menores con cargo: 1

@@ -1,0 +1,9 @@
+{
+ "texto": "TIG/DEL AUTO-QA NO TOCAR - Tigre y Delta A requerir REGULAR 2 ARS USD",
+ "checkin": "11/12/2026",
+ "rooming": "1-2",
+ "costo": 94600,
+ "monedaDeCosto": "ARS",
+ "venta": 96,
+ "monedaDeVenta": "USD"
+}

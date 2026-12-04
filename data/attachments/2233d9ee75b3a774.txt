@@ -1,0 +1,41 @@
+{
+  "item": "AUTO-QA NO TOCAR - Oferta Buenos Aires y Ushuaia (6 días / 5 noches)",
+  "textoEnElBO": "Park Hyatt",
+  "modalidad": "DBL",
+  "fecha": "03/01/2027",
+  "fechaDeSalida": "06/01/2027",
+  "referencia": "AUTO-QA 20261204113222",
+  "observaciones": "Reserva de regresion automatica 20261204113222. No operar.",
+  "detalleDelItem": "Vuelo de llegada AR1234 20261204113222",
+  "cantidadPax": 2,
+  "dobles": 1,
+  "items": [
+    "Park Hyatt",
+    "Tigre y Delta",
+    "Angelitos",
+    "Arakur"
+  ],
+  "importePorItem": {
+    "Park Hyatt": "USD 1.500",
+    "Tigre y Delta": "USD 418",
+    "Angelitos": "USD 138",
+    "Arakur": "USD 612"
+  },
+  "pasajeros": [
+    {
+      "nombre": "PasajeroUno",
+      "apellido": "RegresionBBDCCC",
+      "pasaporte": "QA041132221",
+      "nacimiento": "01/03/1990",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "nombre": "PasajeroDos",
+      "apellido": "RegresionBBDCCC",
+      "pasaporte": "QA041132222",
+      "nacimiento": "02/03/1990",
+      "nacionalidad": "Argentina"
+    }
+  ],
+  "solapa": "Multidestino"
+}

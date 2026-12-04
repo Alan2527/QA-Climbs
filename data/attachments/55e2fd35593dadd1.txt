@@ -1,0 +1,4 @@
+Orden: OP0000038733 (id 38733)
+Total: ARS 94600,00
+Factura a imputar despues: 0001-04083354
+File: AMV-AR-31382

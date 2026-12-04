@@ -1,0 +1,2 @@
+Perú: Por defecto 0.88 / 0.92
+Argentina: Manual 0.8 / 0.6

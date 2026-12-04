@@ -1,0 +1,5 @@
+dias leidos: 365 (01/12/2026 a 30/11/2027)
+operan: 304
+sin salida en meses habilitados: -
+con salida en junio/julio: -
+cerrados: -

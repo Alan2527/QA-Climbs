@@ -1,0 +1,4 @@
+INCLUYE esperado: almuerzo texto de prueba. / drop off en hotel / guía de turismo / traslados vehículo con aire acondicionado y chofer bilingüe
+INCLUYE pantalla: Almuerzo Texto de prueba. / Drop off en hotel / Guía de Turismo / Traslados Vehículo con aire acondicionado y chofer bilingüe
+NO INCLUYE esperado: bebidas texto de prueba 2. / botella de agua la botella de agua no está incluida en el servicio
+NO INCLUYE pantalla: Bebidas Texto de prueba 2. / Botella de agua La botella de agua no está incluida en el servicio

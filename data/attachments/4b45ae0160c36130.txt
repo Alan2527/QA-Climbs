@@ -1,0 +1,13 @@
+{
+ "id": "54905",
+ "codigo": "CC00054905",
+ "referencia": "AUTO-QA COT 20261204110635",
+ "pasajero": "Pasajero Cotizacion 110635",
+ "marcas": [
+  "CC00054905",
+  "AUTO-QA COT 20261204110635",
+  "Pasajero Cotizacion 110635"
+ ]
+}
+
+PDF propio: HTTP 200, marcas visibles: CC00054905 | AUTO-QA COT 20261204110635 | Pasajero Cotizacion 110635

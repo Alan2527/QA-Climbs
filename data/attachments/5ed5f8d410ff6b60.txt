@@ -1,0 +1,8 @@
+Reserva: BO00026988
+File: AMV-AR-31380 (id 34678)
+Servicio: AUTO-QA NO TOCAR - Tigre y Delta
+Pasajero: PasajeroUno RegresionBBDCEA
+Cliente: MULTIVIAJES ARGENTINA SRL
+Costo del item: ARS 94.600
+Venta del item: USD 96
+Items del file: 1

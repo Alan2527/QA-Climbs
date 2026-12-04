@@ -1,0 +1,6 @@
+01/01/2029 - 31/03/2029 | Regular | 1 | 52030 ARS | ext Extendida +21 %
+01/01/2029 - 31/03/2029 | Privado | 1 | 435721 ARS | ext Extendida +21 %
+01/01/2029 - 31/03/2029 | Privado | 2 | 228811 ARS | ext Extendida +21 %
+01/01/2029 - 31/03/2029 | Privado | 3 | 180008.07 ARS | ext Extendida +21 %
+01/01/2029 - 31/03/2029 | Privado | 4 a 6 | 140481 ARS | ext Extendida +21 %
+01/01/2029 - 31/03/2029 | Privado | 7 a 9 | 89661 ARS | ext Extendida +21 %

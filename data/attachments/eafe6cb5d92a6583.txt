@@ -1,0 +1,14 @@
+{
+ "cliente": {
+  "Venta del file": "192",
+  "Facturado": "0",
+  "Cobrado": "0",
+  "Falta cobrar": "192"
+ },
+ "proveedores": {
+  "Costo del file": "126,133",
+  "Facturado": "0",
+  "Pagado": "0",
+  "Falta pagar": "126,133"
+ }
+}

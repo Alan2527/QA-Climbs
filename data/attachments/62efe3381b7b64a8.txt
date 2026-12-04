@@ -1,0 +1,4 @@
+Tarifa del BackOffice: 01/01/2026 - 31/12/2031 | USD 68.2 | recargos [{"idioma":"Inglés","tipo":"porPasajero","valor":15.8}]
+Fila: Espanol 138 -> English 168
+Esperado: Espanol techo(68.2 / 1) x 2 = 138; English techo((68.2 + 15.8) / 1) x 2 = 168
+Total del itinerario: 2670 -> 2700

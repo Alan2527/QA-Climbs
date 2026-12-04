@@ -1,0 +1,4 @@
+Reserva: BO00026966
+File: AMV-AR-31362 (id 34660)
+Factura de proveedor: 0001-04081559 (id 89730)
+Total imputado: ARS 94600,00

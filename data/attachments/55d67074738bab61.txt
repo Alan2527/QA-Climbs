@@ -1,0 +1,1 @@
+AUTO-QA NO TOCAR - CAJA USD: {"inicial":0,"ingreso":768,"salida":0,"balance":768,"final":768}

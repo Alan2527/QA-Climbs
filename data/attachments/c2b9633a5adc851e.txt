@@ -1,0 +1,7 @@
+14364 bytes
+
+[Sheet1]
+Listado de ordenes de pago sin asignar . Backoffice | Listado de ordenes de pago sin asignar . Backoffice | Listado de ordenes de pago sin asignar . Backoffice | Listado de ordenes de pago sin asignar . Backoffice | Listado de ordenes de pago sin asignar . Backoffice | Listado de ordenes de pago sin asignar . Backoffice | Listado de ordenes de pago sin asignar . Backoffice
+Nª de OP | Proveedor | Razon Social | Fecha de Creacion | Moneda | Monto | Observacion
+OP0000038733 | GRUPO SUMMA | GRUPO SUMMA SRL | 04/12/2026 | ARS | 94,6 | Orden de pago de regresion automatica 20261204113354. No operar.
+| | | | | 94,6

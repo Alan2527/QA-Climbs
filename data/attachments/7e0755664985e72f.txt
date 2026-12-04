@@ -1,0 +1,1 @@
+[{"Desde":"01/08/2028","Hasta":"15/08/2028","Texto":"Observacion AUTO-QA 20261204114640: incluye traslado","Idiomas":"ESENPTIT","#4":""}]

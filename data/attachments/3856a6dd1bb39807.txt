@@ -1,0 +1,3 @@
+Español: ficha USD 274 -> carrito USD 274
+Inglés: ficha USD 304 -> carrito USD 304
+Total del carrito: USD 578

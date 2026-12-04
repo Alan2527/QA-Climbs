@@ -1,0 +1,7 @@
+File: AMV-AR-31355 (id 34653)
+Costo del item: ARS 94600
+Venta del item: USD 96
+Factura de proveedor: 04080842 por ARS 94600
+Orden de pago: OP0000038721
+Carta de cobranza: CC00010-00058845 por 96
+Orden de cobro: OC0000020464

@@ -1,0 +1,53 @@
+{
+  "item": "AUTO-QA NO TOCAR - Serie: Buenos Aires (3 dias / 2 noches)",
+  "textoEnElBO": "Park Hyatt",
+  "modalidad": "DBL",
+  "fecha": "07/12/2026",
+  "fechaDeSalida": "09/12/2026",
+  "clave": "2026-12-07",
+  "referencia": "",
+  "observaciones": "",
+  "detalleDelItem": "",
+  "cantidadPax": 5,
+  "habitaciones": 2,
+  "edadDelMenor": 8,
+  "cupoAntes": 194,
+  "pasajeros": [
+    {
+      "nombre": "PasajeroUno",
+      "apellido": "RegresionBBDFBG",
+      "pasaporte": "QA041135161",
+      "nacimiento": "01/03/1990",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "nombre": "PasajeroDos",
+      "apellido": "RegresionBBDFBG",
+      "pasaporte": "QA041135162",
+      "nacimiento": "02/03/1990",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "nombre": "PasajeroTres",
+      "apellido": "RegresionBBDFBG",
+      "pasaporte": "QA041135163",
+      "nacimiento": "03/03/1990",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "nombre": "PasajeroCuatro",
+      "apellido": "RegresionBBDFBG",
+      "pasaporte": "QA041135164",
+      "nacimiento": "04/03/1990",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "nombre": "PasajeroCinco",
+      "apellido": "RegresionBBDFBG",
+      "pasaporte": "QA041135165",
+      "nacimiento": "07/12/2018",
+      "nacionalidad": "Argentina"
+    }
+  ],
+  "solapa": "Series"
+}

@@ -1,0 +1,6 @@
+01/07/2026 - 31/12/2028 | Regular | 1 | 47300 ARS | ext Extendida +10 %
+01/07/2026 - 31/12/2028 | Privado | 1 | 396110 ARS | ext Extendida +10 %
+01/07/2026 - 31/12/2028 | Privado | 2 | 208010 ARS | ext Extendida +10 %
+01/07/2026 - 31/12/2028 | Privado | 3 | 163643.7 ARS | ext Extendida +10 %
+01/07/2026 - 31/12/2028 | Privado | 4 a 6 | 127710 ARS | ext Extendida +10 %
+01/07/2026 - 31/12/2028 | Privado | 7 a 9 | 81510 ARS | ext Extendida +10 %

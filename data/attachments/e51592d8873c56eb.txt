@@ -1,0 +1,4 @@
+INCLUYE esperado: bebidas copa de bienvenida y bebidas libres durante la cena / cena / traslados
+INCLUYE pantalla: Bebidas Copa de bienvenida y bebidas libres durante la cena / Cena / Traslados
+NO INCLUYE esperado: almuerzo texto de prueba. / guía de turismo / tasas y/o impuestos
+NO INCLUYE pantalla: Almuerzo Texto de prueba. / Guía de Turismo / Tasas y/o impuestos

@@ -1,0 +1,38 @@
+{
+ "servicio": {
+  "orden": "3",
+  "detalle": "TIG/DEL AUTO-QA NO TOCAR - Recargo fijo ARS",
+  "tarifa": "REGULAR",
+  "checkin": "07/12/2026",
+  "checkout": "-",
+  "rooming": "1-2",
+  "pax": "2",
+  "costo": "94600",
+  "venta": "96",
+  "monedaDeVenta": "USD",
+  "monedaDeCostoValor": "20",
+  "monedaDeCostoTexto": "ARS",
+  "opcionesDeMoneda": [
+   "10=USD",
+   "20=ARS"
+  ]
+ },
+ "adicional": {
+  "orden": "3",
+  "detalle": "Adicional Idioma English (AUTO-QA NO TOCAR - Recargo fijo ARS)*",
+  "tarifa": "REGULAR",
+  "checkin": "07/12/2026",
+  "checkout": "-",
+  "rooming": "1-2",
+  "pax": "2",
+  "costo": "30000",
+  "venta": "30",
+  "monedaDeVenta": "USD",
+  "monedaDeCostoValor": "20",
+  "monedaDeCostoTexto": "ARS",
+  "opcionesDeMoneda": [
+   "10=USD",
+   "20=ARS"
+  ]
+ }
+}

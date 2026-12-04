@@ -1,0 +1,14 @@
+{
+  "nombre": "AUTO-QA USUARIO 20261204110240",
+  "apellido": "AUTO-QA",
+  "email": "autoqa.usuario+20261204110240@amv.travel",
+  "usuario": "aq20261204110240",
+  "agencia": "AUTO-QA NO TOCAR - Markups B",
+  "pais": "Argentina",
+  "tipo": "Agencia - Vendedor",
+  "moneda": "USD",
+  "estado": "Activo",
+  "estadoEditable": true,
+  "habilitado": true,
+  "veMarkup": true
+}

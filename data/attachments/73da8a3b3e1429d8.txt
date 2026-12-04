@@ -1,0 +1,13 @@
+ID 9975
+{
+  "agencia": "AUTO-QA NO TOCAR - Markups B",
+  "sucursal": "Argentina",
+  "itinerario": "AUTO-QA NO TOCAR - Paquete Buenos Aires y Ushuaia (6 días / 5 noches)",
+  "referencia": "AUTO-QA 20261204110715",
+  "titulo": "AUTO-QA NO TOCAR - Cotizacion 20261204110715",
+  "pax": 2,
+  "sgl": 0,
+  "dbl": 1,
+  "tpl": 0,
+  "inicio": "03/01/2027"
+}

@@ -1,0 +1,1 @@
+{"manual":false,"valor":1000,"texto":"Sin cotización propia usa la del país o la general: 1.000,00."}

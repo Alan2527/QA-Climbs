@@ -1,0 +1,4 @@
+{
+ "cabecera": "King Deluxe - Edificio Posadas .. · Media Pensión",
+ "observacion": "Observacion AUTO-QA 20261204114640: incluye traslado"
+}

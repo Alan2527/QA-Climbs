@@ -1,0 +1,5 @@
+URL: https://qa.bo.amv.travel/booking/files/destination/34665/69481
+"Traer costo de servicios" venia marcado: si
+Destino: 07/12/2026 a 07/12/2026
+Buscador: Desde 07/12/2026 / Hasta 07/12/2026
+Fecha del servicio reservado: 11/12/2026

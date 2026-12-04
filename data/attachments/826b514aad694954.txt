@@ -1,0 +1,7 @@
+{
+ "id": "26950",
+ "codigo": "BO00026950",
+ "referencia": "AUTO-QA 20261204110507",
+ "agencia": "AMV. TRAVEL",
+ "fila": "BO00026950 04/12/2026 08:05 AUTO-QA 20261204110507 PasajeroUno RegresionBBAFAH AMV. TRAVEL autoqa.viejo · Buenos Aires, Argentina Reserva cancelada USD 500"
+}

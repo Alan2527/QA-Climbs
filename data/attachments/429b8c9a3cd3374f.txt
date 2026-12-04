@@ -1,0 +1,9 @@
+{
+ "id": "54905",
+ "codigo": "CC00054905",
+ "referencia": "AUTO-QA COT 20261204110635",
+ "pasajero": "Pasajero Cotizacion 110635",
+ "agencia": "AMV. TRAVEL",
+ "hrefVerDetalle": "https://qa.amv.travel/online/customtours/print/QuoteDetail.aspx?tour=5059&customtour=136419&book=true&quote=54905&showpicture=1&showaddso=1",
+ "fila": "CC00054905 04-12-2026 08:07 AUTO-QA NO TOCAR - Paquete Buenos Aires y Ushuaia (6 días / 5 noches) AMV. TRAVEL AUTO-QA NO TOCAR autoqa.viejo@example.com PAX Pasajero Cotizacion 110635 REFERENCIA AUTO-QA COT 20261204110635 Editar Ver detalle"
+}

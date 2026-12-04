@@ -1,0 +1,4 @@
+Corte 01/01/2028 - 31/01/2028: DBL USD 60 por persona y noche | 2 noches, 2 pax
+Tarifa 01/07/2026 - 31/12/2028 | Regular | ARS 47300 | 2 pax
+pablo1: hotel USD 480, servicio USD 190
+autoqa.markups: hotel USD 300, servicio USD 158

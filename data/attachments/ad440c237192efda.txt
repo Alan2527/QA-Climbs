@@ -1,0 +1,6 @@
+Programa: AUTO-QA NO TOCAR - Programa Buenos Aires
+Salida: 18/01/2027 (regular)
+Habitaciones: 1 single, 1 doble, 1 triple = 6 pasajeros
+Tarifas cargadas por persona: SGL 1000, DBL 800, TPL 700; markup 0.5
+Tarifas por persona para la agencia: SGL 2000, DBL 1600, TPL 1400
+Total esperado: USD 9400

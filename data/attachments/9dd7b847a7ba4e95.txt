@@ -1,0 +1,13 @@
+{
+ "id": "54894",
+ "codigo": "CC00054894",
+ "pdf": "/site/custom-tours/quotes/54894/print?pdf=1",
+ "word": "/api/site/custom-tours/quotes/54894/word?ui-culture=es",
+ "marcas": [
+  "CC00054894",
+  "AUTO-QA COT 20261127222433",
+  "Pasajero Cotizacion 222433"
+ ]
+}
+
+PDF propio: HTTP 200, marcas visibles: CC00054894 | AUTO-QA COT 20261127222433 | Pasajero Cotizacion 222433

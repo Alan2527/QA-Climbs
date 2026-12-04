@@ -1,0 +1,6 @@
+{
+  "facturaTotal": "ARS 94.600",
+  "facturaPendiente": "ARS 94.600",
+  "servicioTotal": "ARS 94.600",
+  "servicioPendiente": "ARS 94.600"
+}

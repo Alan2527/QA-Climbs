@@ -1,0 +1,4 @@
+observaciones: []
+barra: []
+amenities: []
+tags: []

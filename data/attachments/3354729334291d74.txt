@@ -1,0 +1,14 @@
+ID 9977
+{
+  "agencia": "6334",
+  "ejecutivo": "15813",
+  "sucursal": "1",
+  "itinerario": "5059",
+  "referencia": "AUTO-QA MKT 20261204110758",
+  "titulo": "AUTO-QA NO TOCAR - Cotizacion markup 20261204110758",
+  "pax": 2,
+  "sgl": 0,
+  "dbl": 1,
+  "tpl": 0,
+  "inicio": "03/01/2027"
+}

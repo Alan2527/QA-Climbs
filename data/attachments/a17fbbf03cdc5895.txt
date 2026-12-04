@@ -1,0 +1,8 @@
+{
+  "moneda": "USD",
+  "inicial": "0",
+  "ingreso": "672",
+  "salida": "0",
+  "balance": "672",
+  "final": "672"
+}

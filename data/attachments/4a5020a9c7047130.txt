@@ -1,0 +1,2 @@
+Factura de proveedor: 0001-04083856 (id 89746), sin imputar
+Orden de pago: id 38736, sin aprobar

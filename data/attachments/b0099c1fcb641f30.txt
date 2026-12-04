@@ -1,0 +1,24 @@
+18599 bytes
+
+OP0000038735OP0000038735
+04/12/2026 08:3804/12/2026 08:38
+Fecha 04/12/202604/12/2026 Fecha
+Vencimiento 04/12/2026
+Proveedor G RU PO S U MMAG RU PO S U MMA Razón Social GRUPO SUMMA SRL
+Documento CUIT 30-71422246-1 Referencia -
+Observaciones O r den de pago de r egr es ionO r den de pago de r egr es ion
+automatic a 20261204113741. Noautomatic a 20261204113741. No
+oper ar .oper ar . Cotización 1.500
+Datos Bancarios - Monto A RS 94. 600A RS 94. 600
+Fac t uraFac t ura T CT C Im port e sIm port e s As ig.As ig. Im port e sIm port e s
+US DUS D As ig. US DAs ig. US D Fe c haFe c ha Com e nt ariosCom e nt arios
+FCA0001-04083741 1.450
+Total: 94.600
+Ret.: 0
+Pagable:
+94.600
+94.600 Total: 65,241
+Ret.: 0
+Pagable: 65,241
+65,241 04/12/2026 AUTO-QA 04113741
+T O T ALT O T AL 94.60094.600 94.60094.600 65,24165,241 65,24165,241

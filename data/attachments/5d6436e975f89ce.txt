@@ -1,0 +1,7 @@
+14575 bytes
+
+[Sheet1]
+Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice | Listado de Items sin asignar . Backoffice
+#id | File Number | Nº Fact | Detalle | Fecha(s) | Moneda | M. Costo | Costo asignado | Proveedor
+369442 | 31380 | - | TIG/DEL AUTO-QA NO TOCAR - Tigre y Delta* | 07/12/2026 | ARS | 94,6 | 0 | GRUPO SUMMA
+| | | | | | 94,6 | 0

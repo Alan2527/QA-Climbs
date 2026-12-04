@@ -1,0 +1,1 @@
+El incremento va de 0 a 100 %.

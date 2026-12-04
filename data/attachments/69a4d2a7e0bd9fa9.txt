@@ -1,0 +1,291 @@
+87244 bytes
+
+R E SU M E N D E TOTA LE SR E SU M E N D E TOTA LE S (no incluye órdenes de cobro en estado "Pendiente")(no incluye órdenes de cobro en estado "Pendiente")
+DEBE HABER SALDO
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+M OV IM IE N TOSM OV IM IE N TOS
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+Ó R DEN ES DE CO B R O S IN APLICARÓ R DEN ES DE CO B R O S IN APLICAR
+OC 1 8 0 9 7OC 1 8 0 9 7 12/05/2026 1.800 -1 .8 0 0-1 .8 0 0 1.432,78 123213 12/05/2026
+OC 1 8 0 9 9OC 1 8 0 9 9 orden de cobro 1000 viajeros 12/05/2026 1.900 -1 .9 0 0-1 .9 0 0 1.395 123456 12/05/2026
+OC 2 0 2 9 1OC 2 0 2 9 1 Orden de cobro de regresion automatica 20261027125905. No
+operar. 27/10/2026 96 -9 6-9 6 1.500 AUTOQA27125905 27/10/2026
+FACT UR AS / CAR T AS DE CO B R AN Z A — PEN DIEN T ES DE PAG OFACT UR AS / CAR T AS DE CO B R AN Z A — PEN DIEN T ES DE PAG O
+F C I1 0 -5 8 8 0 1F C I1 0 -5 8 8 0 1 A R -A R -
+3 1 2 5 03 1 2 5 0 P A SA J E R OU N O/ R E GR E SION C C D D D A x 2P A SA J E R OU N O/ R E GR E SION C C D D D A x 2 0 1 / 1 2 / 2 0 2 60 1 / 1 2 / 2 0 2 6 5 0 05 0 0 5 0 05 0 0 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+F C I1 0 -5 8 8 0 4F C I1 0 -5 8 8 0 4 A R -A R -
+3 0 5 5 63 0 5 5 6 N ico las / A n g u lo x 1N ico las / A n g u lo x 1 0 1 / 1 2 / 2 0 2 60 1 / 1 2 / 2 0 2 6 1 01 0 1 01 0 1 8 / 1 2 / 2 0 2 61 8 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6
+F C I1 0 -5 8 8 0 5F C I1 0 -5 8 8 0 5 A R -A R -
+3 0 5 5 63 0 5 5 6 N ico las / A n g u lo x 1N ico las / A n g u lo x 1 0 1 / 1 2 / 2 0 2 60 1 / 1 2 / 2 0 2 6 1 01 0 1 01 0 1 8 / 1 2 / 2 0 2 61 8 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6
+F C I1 0 -5 8 8 0 6F C I1 0 -5 8 8 0 6 A R -A R -
+3 0 5 5 63 0 5 5 6 N ico las / A n g u lo x 1N ico las / A n g u lo x 1 0 1 / 1 2 / 2 0 2 60 1 / 1 2 / 2 0 2 6 1 01 0 1 01 0 1 8 / 1 2 / 2 0 2 61 8 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6
+C C 1 0 -5 8 7 2 6C C 1 0 -5 8 7 2 6 A R -A R -
+3 1 0 5 43 1 0 5 4 P A SA J E R OU N O/ R E GR E SION B B F E E I x 2P A SA J E R OU N O/ R E GR E SION B B F E E I x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 2 7C C 1 0 -5 8 7 2 7 A R -A R -
+3 1 0 5 83 1 0 5 8 P A SA J E R OU N O/ R E GR E SION B C A IF D x 2P A SA J E R OU N O/ R E GR E SION B C A IF D x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 2 8C C 1 0 -5 8 7 2 8 A R -A R -
+3 1 0 6 13 1 0 6 1 P A SA J E R OU N O/ R E GR E SION B C B B D B x 2P A SA J E R OU N O/ R E GR E SION B C B B D B x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 3 2C C 1 0 -5 8 7 3 2 A R -A R -
+3 1 0 6 83 1 0 6 8 P A SA J E R OU N O/ R E GR E SION B C B H C F x 2P A SA J E R OU N O/ R E GR E SION B C B H C F x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 4 2C C 1 0 -5 8 7 4 2 A R -A R -
+3 1 0 9 73 1 0 9 7 P A SA J E R OU N O/ R E GR E SION B F B F C C x 2P A SA J E R OU N O/ R E GR E SION B F B F C C x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+AMV - MULTIVIAJES ARGENTINAAMV - MULTIVIAJES ARGENTINA
+C C 1 0 -5 8 7 4 3C C 1 0 -5 8 7 4 3 A R -A R -
+3 1 1 0 03 1 1 0 0 P A SA J E R OU N O/ R E GR E SION B F B IA E x 2P A SA J E R OU N O/ R E GR E SION B F B IA E x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 4 7C C 1 0 -5 8 7 4 7 A R -A R -
+3 1 1 0 93 1 1 0 9 P A SA J E R OU N O/ R E GR E SION B F C E B F x 2P A SA J E R OU N O/ R E GR E SION B F C E B F x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 5 7C C 1 0 -5 8 7 5 7 A R -A R -
+3 1 1 3 73 1 1 3 7 P A SA J E R OU N O/ R E GR E SION B H D B F D x 2P A SA J E R OU N O/ R E GR E SION B H D B F D x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 5 8C C 1 0 -5 8 7 5 8 A R -A R -
+3 1 1 4 03 1 1 4 0 P A SA J E R OU N O/ R E GR E SION B H D E D B x 2P A SA J E R OU N O/ R E GR E SION B H D E D B x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 6 1C C 1 0 -5 8 7 6 1 A R -A R -
+3 1 1 4 73 1 1 4 7 P A SA J E R OU N O/ R E GR E SION B H D J C B x 2P A SA J E R OU N O/ R E GR E SION B H D J C B x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 7 2C C 1 0 -5 8 7 7 2 A R -A R -
+3 1 1 7 73 1 1 7 7 P A SA J E R OU N O/ R E GR E SION B J B GA H x 2P A SA J E R OU N O/ R E GR E SION B J B GA H x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 7 3C C 1 0 -5 8 7 7 3 A R -A R -
+3 1 1 8 03 1 1 8 0 P A SA J E R OU N O/ R E GR E SION B J B IE I x 2P A SA J E R OU N O/ R E GR E SION B J B IE I x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 7 6C C 1 0 -5 8 7 7 6 A R -A R -
+3 1 1 8 33 1 1 8 3 P A SA J E R OU N O/ R E GR E SION B J C E C C x 2P A SA J E R OU N O/ R E GR E SION B J C E C C x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 8 7C C 1 0 -5 8 7 8 7 A R -A R -
+3 1 2 1 73 1 2 1 7 P A SA J E R OU N O/ R E GR E SION C C A GF C x 2P A SA J E R OU N O/ R E GR E SION C C A GF C x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 8 8C C 1 0 -5 8 7 8 8 A R -A R -
+3 1 2 2 03 1 2 2 0 P A SA J E R OU N O/ R E GR E SION C C A J D D x 2P A SA J E R OU N O/ R E GR E SION C C A J D D x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 9 69 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 7 9 1C C 1 0 -5 8 7 9 1 A R -A R -
+3 1 2 2 73 1 2 2 7 P A SA J E R OU N O/ R E GR E SION C C B F A B x 2P A SA J E R OU N O/ R E GR E SION C C B F A B x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 0 9C C 1 0 -5 8 8 0 9 A R -A R -
+3 1 2 7 63 1 2 7 6 P A SA J E R OU N O/ R E GR E SION B E A C C E x 2P A SA J E R OU N O/ R E GR E SION B E A C C E x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 1 1C C 1 0 -5 8 8 1 1 A R -A R -
+3 1 2 7 83 1 2 7 8 P A SA J E R OU N O/ R E GR E SION B E A J A G x 2P A SA J E R OU N O/ R E GR E SION B E A J A G x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 1 3C C 1 0 -5 8 8 1 3 A R -A R -
+3 1 2 8 13 1 2 8 1 P A SA J E R OU N O/ R E GR E SION B E B C C E x 2P A SA J E R OU N O/ R E GR E SION B E B C C E x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 1 6C C 1 0 -5 8 8 1 6 A R -A R -
+3 1 2 8 83 1 2 8 8 P A SA J E R OU N O/ R E GR E SION B E B GB E x 2P A SA J E R OU N O/ R E GR E SION B E B GB E x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 2 1C C 1 0 -5 8 8 2 1 A R -A R -
+3 1 2 9 33 1 2 9 3 P A SA J E R OU N O/ R E GR E SION B E B J F J x 2P A SA J E R OU N O/ R E GR E SION B E B J F J x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 2 8C C 1 0 -5 8 8 2 8 A R -A R -
+3 1 3 1 13 1 3 1 1 P A SA J E R OU N O/ R E GR E SION B E F GB J x 2P A SA J E R OU N O/ R E GR E SION B E F GB J x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 3 0C C 1 0 -5 8 8 3 0 A R -A R -
+3 1 3 1 63 1 3 1 6 P A SA J E R OU N O/ R E GR E SION B F A A C B x 2P A SA J E R OU N O/ R E GR E SION B F A A C B x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+C C 1 0 -5 8 8 3 6C C 1 0 -5 8 8 3 6 A R -A R -
+3 1 3 2 33 1 3 2 3 P A SA J E R OU N O/ R E GR E SION B F A E D J x 2P A SA J E R OU N O/ R E GR E SION B F A E D J x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 5 0C C 1 0 -5 8 8 5 0 A R -A R -
+3 1 3 6 93 1 3 6 9 P A SA J E R OU N O/ R E GR E SION B B C A C F x 2P A SA J E R OU N O/ R E GR E SION B B C A C F x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 9 69 6 0 7 / 1 2 / 2 0 2 60 7 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 2 / 1 1 / 2 0 2 62 2 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 5 1C C 1 0 -5 8 8 5 1 A R -A R -
+3 1 3 7 33 1 3 7 3 P A SA J E R OU N O/ R E GR E SION B B C E F C x 2P A SA J E R OU N O/ R E GR E SION B B C E F C x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 9 69 6 0 7 / 1 2 / 2 0 2 60 7 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 2 / 1 1 / 2 0 2 62 2 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 0 7C C 1 0 -5 8 8 0 7 A R -A R -
+3 1 2 7 53 1 2 7 5 P A SA J E R OU N O/ R E GR E SION B E A B C G x 2P A SA J E R OU N O/ R E GR E SION B E A B C G x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 1 0C C 1 0 -5 8 8 1 0 A R -A R -
+3 1 2 7 73 1 2 7 7 P A SA J E R OU N O/ R E GR E SION B E A IB A x 2P A SA J E R OU N O/ R E GR E SION B E A IB A x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 1 4C C 1 0 -5 8 8 1 4 A R -A R -
+3 1 2 8 23 1 2 8 2 P A SA J E R OU N O/ R E GR E SION B E B D A G x 2P A SA J E R OU N O/ R E GR E SION B E B D A G x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 1 5C C 1 0 -5 8 8 1 5 A R -A R -
+3 1 2 8 73 1 2 8 7 P A SA J E R OU N O/ R E GR E SION B E B F F I x 2P A SA J E R OU N O/ R E GR E SION B E B F F I x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 2 2C C 1 0 -5 8 8 2 2 A R -A R -
+3 1 2 9 73 1 2 9 7 P A SA J E R OU N O/ R E GR E SION B E C C D B x 2P A SA J E R OU N O/ R E GR E SION B E C C D B x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 2 9C C 1 0 -5 8 8 2 9 A R -A R -
+3 1 3 1 43 1 3 1 4 P A SA J E R OU N O/ R E GR E SION B E F J B A x 2P A SA J E R OU N O/ R E GR E SION B E F J B A x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 3 2C C 1 0 -5 8 8 3 2 A R -A R -
+3 1 3 1 93 1 3 1 9 P A SA J E R OU N O/ R E GR E SION B F A B E F x 2P A SA J E R OU N O/ R E GR E SION B F A B E F x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 9 69 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 3 7C C 1 0 -5 8 8 3 7 A R -A R -
+3 1 3 2 73 1 3 2 7 P A SA J E R OU N O/ R E GR E SION B F A H B J x 2P A SA J E R OU N O/ R E GR E SION B F A H B J x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 4 3C C 1 0 -5 8 8 4 3 A R -A R -
+3 1 3 5 13 1 3 5 1 P A SA J E R OU N O/ R E GR E SION B B A E F I x 2P A SA J E R OU N O/ R E GR E SION B B A E F I x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 9 69 6 1 1 / 1 2 / 2 0 2 61 1 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 6 / 1 1 / 2 0 2 62 6 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 4 4C C 1 0 -5 8 8 4 4 A R -A R -
+3 1 3 5 43 1 3 5 4 P A SA J E R OU N O/ R E GR E SION B B A H F D x 2P A SA J E R OU N O/ R E GR E SION B B A H F D x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 9 69 6 1 1 / 1 2 / 2 0 2 61 1 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 6 / 1 1 / 2 0 2 62 6 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 8 4 7C C 1 0 -5 8 8 4 7 A R -A R -
+3 1 3 6 03 1 3 6 0 P A SA J E R OU N O/ R E GR E SION B B B F B H x 2P A SA J E R OU N O/ R E GR E SION B B B F B H x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 1 0 61 0 6 1 0 61 0 6 1 1 / 1 2 / 2 0 2 61 1 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 2 6 / 1 1 / 2 0 2 62 6 / 1 1 / 2 0 2 6
+C C 1 0 -5 8 3 5 0C C 1 0 -5 8 3 5 0 2 9 6 1 12 9 6 1 1 TE ST/ 4 4 0 8 x 1TE ST/ 4 4 0 8 x 1 1 0 / 1 0 / 2 0 2 61 0 / 1 0 / 2 0 2 6 1 .1 7 21 .1 7 2 1 .1 7 21 .1 7 2 0 9 / 0 1 / 2 0 2 70 9 / 0 1 / 2 0 2 7 11 -3 0 d ías-3 0 d ías -- 2 5 / 1 2 / 2 0 2 62 5 / 1 2 / 2 0 2 6
+C C 1 0 -5 8 6 7 9C C 1 0 -5 8 6 7 9 A R -A R -
+3 0 8 8 73 0 8 8 7 U N O/ P R U E B A x 8U N O/ P R U E B A x 8 2 6 / 1 1 / 2 0 2 62 6 / 1 1 / 2 0 2 6 1 4 .9 9 21 4 .9 9 2 1 4 .9 9 21 4 .9 9 2 1 0 / 0 1 / 2 0 2 71 0 / 0 1 / 2 0 2 7 11 -3 0 d ías-3 0 d ías -- 2 6 / 1 2 / 2 0 2 62 6 / 1 2 / 2 0 2 6
+D N I1 0 -5 8 8 0 3D N I1 0 -5 8 8 0 3 A R -A R -
+3 1 2 5 03 1 2 5 0 P A SA J E R OU N O/ R E GR E SION C C D D D A x 2P A SA J E R OU N O/ R E GR E SION C C D D D A x 2 0 1 / 1 2 / 2 0 2 60 1 / 1 2 / 2 0 2 6 5 0 05 0 0 5 0 05 0 0 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+C N I1 0 -5 8 8 0 2C N I1 0 -5 8 8 0 2 A R -A R -
+3 1 2 5 03 1 2 5 0 P A SA J E R OU N O/ R E GR E SION C C D D D A x 2P A SA J E R OU N O/ R E GR E SION C C D D D A x 2 0 1 / 1 2 / 2 0 2 60 1 / 1 2 / 2 0 2 6 -5 0 0-5 0 0 -5 0 0-5 0 0 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 V en cid oV en cid o -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+FACT UR AS / CAR T AS DE CO B R AN Z A — PAG ADASFACT UR AS / CAR T AS DE CO B R AN Z A — PAG ADAS
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+C C 1 0 -5 8 7 2 9C C 1 0 -5 8 7 2 9 A R -A R -
+3 1 0 6 23 1 0 6 2 P A SA J E R OU N O/ R E GR E SION B C B C B H x 2P A SA J E R OU N O/ R E GR E SION B C B C B H x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 0 9OC 2 0 4 0 9 Orden de cobro de regresion automatica 20261127121217. No
+operar. 27/11/2026 96 1 AUTOQA27121217 27/11/2026
+C C 1 0 -5 8 7 3 0C C 1 0 -5 8 7 3 0 A R -A R -
+3 1 0 6 33 1 0 6 3 P A SA J E R OU N O/ R E GR E SION B C B D B I x 2P A SA J E R OU N O/ R E GR E SION B C B D B I x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 1 0OC 2 0 4 1 0 Orden de cobro de regresion automatica 20261127121318. No
+operar. 27/11/2026 96 1 AUTOQA27121318 27/11/2026
+C C 1 0 -5 8 7 3 1C C 1 0 -5 8 7 3 1 A R -A R -
+3 1 0 6 43 1 0 6 4 P A SA J E R OU N O/ R E GR E SION B C B E B E x 2P A SA J E R OU N O/ R E GR E SION B C B E B E x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 1 1OC 2 0 4 1 1 Orden de cobro de regresion automatica 20261127121414. No
+operar. 27/11/2026 96 1 AUTOQA27121414 27/11/2026
+C C 1 0 -5 8 7 3 5C C 1 0 -5 8 7 3 5 A R -A R -
+3 1 0 7 53 1 0 7 5 P A SA J E R OU N O/ R E GR E SION B C C D B G x 2P A SA J E R OU N O/ R E GR E SION B C C D B G x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 1 2OC 2 0 4 1 2 Orden de cobro de regresion automatica 20261127122316. No
+operar. 27/11/2026 96 1 AUTOQA27122316 27/11/2026
+C C 1 0 -5 8 7 4 4C C 1 0 -5 8 7 4 4 A R -A R -
+3 1 1 0 13 1 1 0 1 P A SA J E R OU N O/ R E GR E SION B F B IF C x 2P A SA J E R OU N O/ R E GR E SION B F B IF C x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 1 7OC 2 0 4 1 7 Orden de cobro de regresion automatica 20261127151852. No
+operar. 27/11/2026 96 1 AUTOQA27151852 27/11/2026
+C C 1 0 -5 8 7 4 5C C 1 0 -5 8 7 4 5 A R -A R -
+3 1 1 0 43 1 1 0 4 P A SA J E R OU N O/ R E GR E SION B F B J F F x 2P A SA J E R OU N O/ R E GR E SION B F B J F F x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 1 8OC 2 0 4 1 8 Orden de cobro de regresion automatica 20261127151955. No
+operar. 27/11/2026 96 1 AUTOQA27151955 27/11/2026
+C C 1 0 -5 8 7 4 6C C 1 0 -5 8 7 4 6 A R -A R -
+3 1 1 0 63 1 1 0 6 P A SA J E R OU N O/ R E GR E SION B F C A F C x 2P A SA J E R OU N O/ R E GR E SION B F C A F C x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 1 9OC 2 0 4 1 9 Orden de cobro de regresion automatica 20261127152052. No
+operar. 27/11/2026 96 1 AUTOQA27152052 27/11/2026
+C C 1 0 -5 8 7 5 2C C 1 0 -5 8 7 5 2 A R -A R -
+3 1 1 2 03 1 1 2 0 P A SA J E R OU N O/ R E GR E SION B F D A F F x 2P A SA J E R OU N O/ R E GR E SION B F D A F F x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 2 1OC 2 0 4 2 1 Orden de cobro de regresion automatica 20261127153055. No
+operar. 27/11/2026 96 1 AUTOQA27153055 27/11/2026
+C C 1 0 -5 8 7 5 9C C 1 0 -5 8 7 5 9 A R -A R -
+3 1 1 4 13 1 1 4 1 P A SA J E R OU N O/ R E GR E SION B H D F B H x 2P A SA J E R OU N O/ R E GR E SION B H D F B H x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 2 5OC 2 0 4 2 5 Orden de cobro de regresion automatica 20261127173517. No
+operar. 27/11/2026 96 1 AUTOQA27173517 27/11/2026
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+C C 1 0 -5 8 7 6 0C C 1 0 -5 8 7 6 0 A R -A R -
+3 1 1 4 23 1 1 4 2 P A SA J E R OU N O/ R E GR E SION B H D GB B x 2P A SA J E R OU N O/ R E GR E SION B H D GB B x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 2 6OC 2 0 4 2 6 Orden de cobro de regresion automatica 20261127173611. No
+operar. 27/11/2026 96 1 AUTOQA27173611 27/11/2026
+C C 1 0 -5 8 7 6 2C C 1 0 -5 8 7 6 2 A R -A R -
+3 1 1 5 53 1 1 5 5 P A SA J E R OU N O/ R E GR E SION B H E D D I x 2P A SA J E R OU N O/ R E GR E SION B H E D D I x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 2 7OC 2 0 4 2 7 Orden de cobro de regresion automatica 20261127174338. No
+operar. 27/11/2026 96 1 AUTOQA27174338 27/11/2026
+C C 1 0 -5 8 7 7 0C C 1 0 -5 8 7 7 0 A R -A R -
+3 1 1 7 43 1 1 7 4 P A SA J E R OU N O/ R E GR E SION B ID D F F x 2P A SA J E R OU N O/ R E GR E SION B ID D F F x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 3 1OC 2 0 4 3 1 Orden de cobro de regresion automatica 20261127183355. No
+operar. 27/11/2026 96 1 AUTOQA27183355 27/11/2026
+C C 1 0 -5 8 7 7 4C C 1 0 -5 8 7 7 4 A R -A R -
+3 1 1 8 13 1 1 8 1 P A SA J E R OU N O/ R E GR E SION B J B J D E x 2P A SA J E R OU N O/ R E GR E SION B J B J D E x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 3 3OC 2 0 4 3 3 Orden de cobro de regresion automatica 20261127191934. No
+operar. 27/11/2026 96 1 AUTOQA27191934 27/11/2026
+C C 1 0 -5 8 7 7 5C C 1 0 -5 8 7 7 5 A R -A R -
+3 1 1 8 23 1 1 8 2 P A SA J E R OU N O/ R E GR E SION B J C A D B x 2P A SA J E R OU N O/ R E GR E SION B J C A D B x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 3 4OC 2 0 4 3 4 Orden de cobro de regresion automatica 20261127192031. No
+operar. 27/11/2026 96 1 AUTOQA27192031 27/11/2026
+C C 1 0 -5 8 7 7 7C C 1 0 -5 8 7 7 7 A R -A R -
+3 1 1 9 33 1 1 9 3 P A SA J E R OU N O/ R E GR E SION B J C IE J x 2P A SA J E R OU N O/ R E GR E SION B J C IE J x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 3 5OC 2 0 4 3 5 Orden de cobro de regresion automatica 20261127192849. No
+operar. 27/11/2026 96 1 AUTOQA27192849 27/11/2026
+C C 1 0 -5 8 7 8 5C C 1 0 -5 8 7 8 5 A R -A R -
+3 1 2 1 43 1 2 1 4 P A SA J E R OU N O/ R E GR E SION C A C J E A x 2P A SA J E R OU N O/ R E GR E SION C A C J E A x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 3 9OC 2 0 4 3 9 Orden de cobro de regresion automatica 20261127202940. No
+operar. 27/11/2026 96 1 AUTOQA27202940 27/11/2026
+C C 1 0 -5 8 7 8 9C C 1 0 -5 8 7 8 9 A R -A R -
+3 1 2 2 13 1 2 2 1 P A SA J E R OU N O/ R E GR E SION C C B A B J x 2P A SA J E R OU N O/ R E GR E SION C C B A B J x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 4 1OC 2 0 4 4 1 Orden de cobro de regresion automatica 20261127221019. No
+operar. 27/11/2026 96 1 AUTOQA27221019 27/11/2026
+C C 1 0 -5 8 7 9 0C C 1 0 -5 8 7 9 0 A R -A R -
+3 1 2 2 23 1 2 2 2 P A SA J E R OU N O/ R E GR E SION C C B B B G x 2P A SA J E R OU N O/ R E GR E SION C C B B B G x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 4 2OC 2 0 4 4 2 Orden de cobro de regresion automatica 20261127221116. No
+operar. 27/11/2026 96 1 AUTOQA27221116 27/11/2026
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+C C 1 0 -5 8 7 9 9C C 1 0 -5 8 7 9 9 A R -A R -
+3 1 2 5 33 1 2 5 3 P A SA J E R OU N O/ R E GR E SION C D B D A G x 2P A SA J E R OU N O/ R E GR E SION C D B D A G x 2 2 7 / 1 1 / 2 0 2 62 7 / 1 1 / 2 0 2 6 9 69 6 00 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 11 -- 1 9 / 1 1 / 2 0 2 61 9 / 1 1 / 2 0 2 6
+OC 2 0 4 4 6OC 2 0 4 4 6 Orden de cobro de regresion automatica 20261127231306. No
+operar. 27/11/2026 96 1 AUTOQA27231306 27/11/2026
+C C 1 0 -5 8 8 1 8C C 1 0 -5 8 8 1 8 A R -A R -
+3 1 2 9 03 1 2 9 0 P A SA J E R OU N O/ R E GR E SION B E B H B D x 2P A SA J E R OU N O/ R E GR E SION B E B H B D x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 4 9OC 2 0 4 4 9 Orden de cobro de regresion automatica 20261203141713. No
+operar. 03/12/2026 96 1 AUTOQAC3141713 03/12/2026
+C C 1 0 -5 8 8 2 0C C 1 0 -5 8 8 2 0 A R -A R -
+3 1 2 9 23 1 2 9 2 P A SA J E R OU N O/ R E GR E SION B E B IC C x 2P A SA J E R OU N O/ R E GR E SION B E B IC C x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 5 1OC 2 0 4 5 1 Orden de cobro de regresion automatica 20261203141822. No
+operar. 03/12/2026 96 1 AUTOQAC3141822 03/12/2026
+C C 1 0 -5 8 8 2 3C C 1 0 -5 8 8 2 3 A R -A R -
+3 1 3 0 13 1 3 0 1 P A SA J E R OU N O/ R E GR E SION B E C E D H x 2P A SA J E R OU N O/ R E GR E SION B E C E D H x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 5 2OC 2 0 4 5 2 Orden de cobro de regresion automatica 20261203142437. No
+operar. 03/12/2026 96 1 AUTOQA03142437 03/12/2026
+C C 1 0 -5 8 8 2 6C C 1 0 -5 8 8 2 6 A R -A R -
+3 1 3 0 83 1 3 0 8 P A SA J E R OU N O/ R E GR E SION B E D D F F x 2P A SA J E R OU N O/ R E GR E SION B E D D F F x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 5 5OC 2 0 4 5 5 Orden de cobro de regresion automatica 20261203143355. No
+operar. 03/12/2026 96 1 AUTOQAC3143355 03/12/2026
+C C 1 0 -5 8 8 3 1C C 1 0 -5 8 8 3 1 A R -A R -
+3 1 3 1 83 1 3 1 8 P A SA J E R OU N O/ R E GR E SION B F A B C A x 2P A SA J E R OU N O/ R E GR E SION B F A B C A x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 5 6OC 2 0 4 5 6 Orden de cobro de regresion automatica 20261203150120. No
+operar. 03/12/2026 96 1 AUTOQAC3150120 03/12/2026
+C C 1 0 -5 8 8 3 4C C 1 0 -5 8 8 3 4 A R -A R -
+3 1 3 2 13 1 3 2 1 P A SA J E R OU N O/ R E GR E SION B F A C D I x 2P A SA J E R OU N O/ R E GR E SION B F A C D I x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 5 8OC 2 0 4 5 8 Orden de cobro de regresion automatica 20261203150238. No
+operar. 03/12/2026 96 1 AUTOQAC3150238 03/12/2026
+C C 1 0 -5 8 8 3 8C C 1 0 -5 8 8 3 8 A R -A R -
+3 1 3 3 23 1 3 3 2 P A SA J E R OU N O/ R E GR E SION B F A J D G x 2P A SA J E R OU N O/ R E GR E SION B F A J D G x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 6 0OC 2 0 4 6 0 Orden de cobro de regresion automatica 20261203150936. No
+operar. 03/12/2026 96 1 AUTOQA03150936 03/12/2026
+C C 1 0 -5 8 8 4 1C C 1 0 -5 8 8 4 1 A R -A R -
+3 1 3 3 83 1 3 3 8 P A SA J E R OU N O/ R E GR E SION B F B H E C x 2P A SA J E R OU N O/ R E GR E SION B F B H E C x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 0 6 / 1 2 / 2 0 2 60 6 / 1 2 / 2 0 2 6 11 -- 2 1 / 1 1 / 2 0 2 62 1 / 1 1 / 2 0 2 6
+OC 2 0 4 6 3OC 2 0 4 6 3 Orden de cobro de regresion automatica 20261203151742. No
+operar. 03/12/2026 96 1 AUTOQAC3151742 03/12/2026
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+C C 1 0 -5 8 8 5 2C C 1 0 -5 8 8 5 2 A R -A R -
+3 1 3 7 43 1 3 7 4 P A SA J E R OU N O/ R E GR E SION B B C F F I x 2P A SA J E R OU N O/ R E GR E SION B B C F F I x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 00 0 7 / 1 2 / 2 0 2 60 7 / 1 2 / 2 0 2 6 11 -- 2 2 / 1 1 / 2 0 2 62 2 / 1 1 / 2 0 2 6
+OC 2 0 4 6 7OC 2 0 4 6 7 Orden de cobro de regresion automatica 20261204112558. No
+operar. 04/12/2026 96 1 AUTOQAC4112558 04/12/2026
+C C 1 0 -5 8 8 5 3C C 1 0 -5 8 8 5 3 A R -A R -
+3 1 3 7 53 1 3 7 5 P A SA J E R OU N O/ R E GR E SION B B C H B J x 2P A SA J E R OU N O/ R E GR E SION B B C H B J x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 00 0 7 / 1 2 / 2 0 2 60 7 / 1 2 / 2 0 2 6 11 -- 2 2 / 1 1 / 2 0 2 62 2 / 1 1 / 2 0 2 6
+OC 2 0 4 6 8OC 2 0 4 6 8 Orden de cobro de regresion automatica 20261204112719. No
+operar. 04/12/2026 96 1 AUTOQAC4112719 04/12/2026
+C C 1 0 -5 8 8 1 7C C 1 0 -5 8 8 1 7 A R -A R -
+3 1 2 8 93 1 2 8 9 P A SA J E R OU N O/ R E GR E SION B E B GE H x 2P A SA J E R OU N O/ R E GR E SION B E B GE H x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 4 8OC 2 0 4 4 8 Orden de cobro de regresion automatica 20261203141647. No
+operar. 03/12/2026 96 1 AUTOQA03141647 03/12/2026
+C C 1 0 -5 8 8 1 9C C 1 0 -5 8 8 1 9 A R -A R -
+3 1 2 9 13 1 2 9 1 P A SA J E R OU N O/ R E GR E SION B E B H E J x 2P A SA J E R OU N O/ R E GR E SION B E B H E J x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 5 0OC 2 0 4 5 0 Orden de cobro de regresion automatica 20261203141749. No
+operar. 03/12/2026 96 1 AUTOQA03141749 03/12/2026
+C C 1 0 -5 8 8 2 4C C 1 0 -5 8 8 2 4 A R -A R -
+3 1 3 0 53 1 3 0 5 P A SA J E R OU N O/ R E GR E SION B E C H B G x 2P A SA J E R OU N O/ R E GR E SION B E C H B G x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 5 3OC 2 0 4 5 3 Orden de cobro de regresion automatica 20261203142716. No
+operar. 03/12/2026 96 1 AUTOQA03142716 03/12/2026
+C C 1 0 -5 8 8 2 5C C 1 0 -5 8 8 2 5 A R -A R -
+3 1 3 0 73 1 3 0 7 P A SA J E R OU N O/ R E GR E SION B E D B A I x 2P A SA J E R OU N O/ R E GR E SION B E D B A I x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 5 4OC 2 0 4 5 4 Orden de cobro de regresion automatica 20261203143108. No
+operar. 03/12/2026 96 1 AUTOQA03143108 03/12/2026
+C C 1 0 -5 8 8 3 3C C 1 0 -5 8 8 3 3 A R -A R -
+3 1 3 2 03 1 3 2 0 P A SA J E R OU N O/ R E GR E SION B F A C D C x 2P A SA J E R OU N O/ R E GR E SION B F A C D C x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 5 7OC 2 0 4 5 7 Orden de cobro de regresion automatica 20261203150232. No
+operar. 03/12/2026 96 1 AUTOQA03150232 03/12/2026
+C C 1 0 -5 8 8 3 5C C 1 0 -5 8 8 3 5 A R -A R -
+3 1 3 2 23 1 3 2 2 P A SA J E R OU N O/ R E GR E SION B F A D C I x 2P A SA J E R OU N O/ R E GR E SION B F A D C I x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 5 9OC 2 0 4 5 9 Orden de cobro de regresion automatica 20261203150328. No
+operar. 03/12/2026 96 1 AUTOQA03150328 03/12/2026
+C C 1 0 -5 8 8 3 9C C 1 0 -5 8 8 3 9 A R -A R -
+3 1 3 3 43 1 3 3 4 P A SA J E R OU N O/ R E GR E SION B F B B E A x 2P A SA J E R OU N O/ R E GR E SION B F B B E A x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 6 1OC 2 0 4 6 1 Orden de cobro de regresion automatica 20261203151140. No
+operar. 03/12/2026 96 1 AUTOQA03151140 03/12/2026
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+C C 1 0 -5 8 8 4 0C C 1 0 -5 8 8 4 0 A R -A R -
+3 1 3 3 73 1 3 3 7 P A SA J E R OU N O/ R E GR E SION B F B F C F x 2P A SA J E R OU N O/ R E GR E SION B F B F C F x 2 0 3 / 1 2 / 2 0 2 60 3 / 1 2 / 2 0 2 6 9 69 6 00 1 0 / 1 2 / 2 0 2 61 0 / 1 2 / 2 0 2 6 11 -- 2 5 / 1 1 / 2 0 2 62 5 / 1 1 / 2 0 2 6
+OC 2 0 4 6 2OC 2 0 4 6 2 Orden de cobro de regresion automatica 20261203151525. No
+operar. 03/12/2026 96 1 AUTOQA03151525 03/12/2026
+C C 1 0 -5 8 8 4 5C C 1 0 -5 8 8 4 5 A R -A R -
+3 1 3 5 53 1 3 5 5 P A SA J E R OU N O/ R E GR E SION B B A IE C x 2P A SA J E R OU N O/ R E GR E SION B B A IE C x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 00 1 1 / 1 2 / 2 0 2 61 1 / 1 2 / 2 0 2 6 11 -- 2 6 / 1 1 / 2 0 2 62 6 / 1 1 / 2 0 2 6
+OC 2 0 4 6 4OC 2 0 4 6 4 Orden de cobro de regresion automatica 20261204110842. No
+operar. 04/12/2026 96 1 AUTOQA04110842 04/12/2026
+C C 1 0 -5 8 8 4 6C C 1 0 -5 8 8 4 6 A R -A R -
+3 1 3 5 63 1 3 5 6 P A SA J E R OU N O/ R E GR E SION B B A J E D x 2P A SA J E R OU N O/ R E GR E SION B B A J E D x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 00 1 1 / 1 2 / 2 0 2 61 1 / 1 2 / 2 0 2 6 11 -- 2 6 / 1 1 / 2 0 2 62 6 / 1 1 / 2 0 2 6
+OC 2 0 4 6 5OC 2 0 4 6 5 Orden de cobro de regresion automatica 20261204110943. No
+operar. 04/12/2026 96 1 AUTOQA04110943 04/12/2026
+C C 1 0 -5 8 8 4 8C C 1 0 -5 8 8 4 8 A R -A R -
+3 1 3 6 83 1 3 6 8 P A SA J E R OU N O/ R E GR E SION B B B J F H x 2P A SA J E R OU N O/ R E GR E SION B B B J F H x 2 0 4 / 1 2 / 2 0 2 60 4 / 1 2 / 2 0 2 6 9 69 6 00 1 1 / 1 2 / 2 0 2 61 1 / 1 2 / 2 0 2 6 11 -- 2 6 / 1 1 / 2 0 2 62 6 / 1 1 / 2 0 2 6
+OC 2 0 4 6 6OC 2 0 4 6 6 Orden de cobro de regresion automatica 20261204111957. No
+operar. 04/12/2026 96 1 AUTOQA04111957 04/12/2026
+2 4 .2 2 62 4 .2 2 6 7 .6 3 67 .6 3 6 1 6 .5 9 01 6 .5 9 0
+COMPROBANTE FILE PAX / DETALLE FECHA DEBE HABER SALDO IN TC V RECIBO VENCIMIENTO COMENTARIO
+NOTA : Todos los gastos bancarios corren por cuenta del ordenante, quien debe dar al banco instrucciones al respectoNOTA : Todos los gastos bancarios corren por cuenta del ordenante, quien debe dar al banco instrucciones al respecto
+DATOS BANCARIOSDATOS BANCARIOS
+BANK OF AMERICA, N.A.BANK OF AMERICA, N.A.
+BENEFICIARIO: AMV TRAVEL LLCBENEFICIARIO: AMV TRAVEL LLC
+DIRECCION DEL BENEFICIARIO : 800 SE 4TH AVE STE 139 HALLANDLE BCH FL 33009-6493DIRECCION DEL BENEFICIARIO : 800 SE 4TH AVE STE 139 HALLANDLE BCH FL 33009-6493
+CHECKING ACCOUNTCHECKING ACCOUNT
+NUMERO DE CUENTA: 2290 5777 3789NUMERO DE CUENTA: 2290 5777 3789
+CODIGO ABA: 026009593CODIGO ABA: 026009593
+CODIGO SWIFT: BOFAUS3NCODIGO SWIFT: BOFAUS3N
+Nota: Todos los gastos generados por el envió de transferencias deben ser asumidos por el ordenante colocar OUR en la instruccion de la transferenciaNota: Todos los gastos generados por el envió de transferencias deben ser asumidos por el ordenante colocar OUR en la instruccion de la transferencia
+RUTA (SOLO PARA TRANSFERENCIAS ACH) : 063100277RUTA (SOLO PARA TRANSFERENCIAS ACH) : 063100277
+PAGOS ZELLE : gabriel@amv.travelPAGOS ZELLE : gabriel@amv.travel

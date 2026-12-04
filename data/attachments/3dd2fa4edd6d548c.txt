@@ -1,0 +1,8 @@
+precio = techo(costo / cotizacion / 0.5)
+
+OK   Regular | -  ->  ARS 47300 / 0.5 = 95  /  portal 95
+OK   Privado | 1  ->  ARS 396110 / 0.5 = 793  /  portal 793
+OK   Privado | 2  ->  ARS 208010 / 0.5 = 417  /  portal 417
+OK   Privado | 3  ->  ARS 163643.7 / 0.5 = 328  /  portal 328
+OK   Privado | 4-6  ->  ARS 127710 / 0.5 = 256  /  portal 256
+OK   Privado | 7-9  ->  ARS 81510 / 0.5 = 164  /  portal 164

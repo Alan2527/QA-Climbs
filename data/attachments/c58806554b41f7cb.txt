@@ -1,0 +1,4 @@
+Estandar: SGL 1600 | DBL 1000 | TPL 900 | Menores 500
+Superior: SGL 1920 | DBL 1200 | TPL 1080 | Menores 500
+Primera: SGL 2400 | DBL 1500 | TPL 1350 | Menores 500
+Lujo: SGL 3200 | DBL 2000 | TPL 1800 | Menores 500

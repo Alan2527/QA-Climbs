@@ -1,0 +1,8 @@
+precio = techo(costo / cotizacion / 0.6)
+
+MAL  Regular | -  ->  ARS 47300 / 0.6 = 79  /  portal 40
+MAL  Privado | 1  ->  ARS 396110 / 0.6 = 661  /  portal 331
+MAL  Privado | 2  ->  ARS 208010 / 0.6 = 347  /  portal 174
+MAL  Privado | 3  ->  ARS 163643.7 / 0.6 = 273  /  portal 137
+MAL  Privado | 4-6  ->  ARS 127710 / 0.6 = 213  /  portal 107
+MAL  Privado | 7-9  ->  ARS 81510 / 0.6 = 136  /  portal 68

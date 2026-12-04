@@ -1,0 +1,7 @@
+{
+  "moneda": "ARS",
+  "ordenTotal": "94.600",
+  "ordenPendiente": "94.600",
+  "facturaPagable": "94.600",
+  "facturaPendiente": "56.760"
+}

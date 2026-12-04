@@ -1,0 +1,31 @@
+{
+  "item": "AUTO-QA NO TOCAR - Park Hyatt Palacio Duhau",
+  "textoEnElBO": "Park Hyatt",
+  "habitacion": "King Deluxe - Edificio Posadas ..",
+  "modalidad": "Doble",
+  "fecha": "11/12/2026",
+  "fechaDeSalida": "12/12/2026",
+  "referencia": "AUTO-QA 20261204113436",
+  "observaciones": "Reserva de regresion automatica 20261204113436. No operar.",
+  "detalleDelItem": "Vuelo de llegada AR1234 20261204113436",
+  "habitaciones": 1,
+  "adultos": 2,
+  "cantidadPax": 2,
+  "pasajeros": [
+    {
+      "nombre": "PasajeroUno",
+      "apellido": "RegresionBBDEDG",
+      "pasaporte": "QA041134361",
+      "nacimiento": "01/03/1990",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "nombre": "PasajeroDos",
+      "apellido": "RegresionBBDEDG",
+      "pasaporte": "QA041134362",
+      "nacimiento": "02/03/1990",
+      "nacionalidad": "Argentina"
+    }
+  ],
+  "solapa": "Carrito de compras"
+}

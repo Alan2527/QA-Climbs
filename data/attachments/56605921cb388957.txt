@@ -1,0 +1,6 @@
+{
+ "estado": "80",
+ "estadoTexto": "FACTURADO",
+ "vencimiento": "",
+ "checkin": "07/12/2026"
+}

@@ -1,0 +1,4 @@
+observaciones: ["Depende de las condiciones del tráfico","Consultar por adicionales fuera del radio céntrico"]
+barra: [{"texto":"01:30","meses":"","items":[],"esCalendario":false},{"texto":"ES, EN, PT","meses":"","items":["Español","English","Portuguese"],"esCalendario":false},{"texto":"Todos los dias","meses":"Ene–Feb, Abr–May, Jul–Ago, Oct–Nov","items":["• Días: Todos los dias","• Temporada: enero a febrero, abril a mayo, julio a agosto, octubre a noviembre"],"esCalendario":true}]
+amenities: [{"estado":"Incluye","nombre":"Almuerzo","nota":"Texto de prueba."},{"estado":"No incluye","nombre":"Bebidas","nota":"Texto de prueba 2."}]
+tags: ["AUTO-QA Nocturno"]

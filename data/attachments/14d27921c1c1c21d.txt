@@ -1,0 +1,9 @@
+ficha (precio unitario)        USD 105
+ficha (total)                  USD 210
+carrito (total del item)       USD 210
+historial (total)              USD 106
+bandeja (columna Venta)        USD 106
+detalle (Venta del item)       USD 106
+detalle (V. markup del item)   USD 210
+file (Venta del item)          USD 106
+file (Venta en Totales)        USD 106

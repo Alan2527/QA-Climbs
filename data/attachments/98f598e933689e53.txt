@@ -1,0 +1,4 @@
+INCLUYE esperado: bebidas bebidas a cargo del pasajero durante la navegación / guía de turismo / navegación navegación en catamarán compartido por el delta / traslados
+INCLUYE pantalla: Bebidas Bebidas a cargo del pasajero durante la navegación / Guía de Turismo / Navegación Navegación en catamarán compartido por el Delta / Traslados
+NO INCLUYE esperado: almuerzo el almuerzo no está incluido, hay parada en restaurante / drop off en hotel / otro servicio no especificado
+NO INCLUYE pantalla: Almuerzo El almuerzo no está incluido, hay parada en restaurante / Drop off en hotel / Otro servicio no especificado

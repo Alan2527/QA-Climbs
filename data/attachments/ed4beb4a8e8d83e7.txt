@@ -1,0 +1,18 @@
+{
+  "proveedor": "GRUPO SUMMA",
+  "razonSocial": "GRUPO SUMMA SRL",
+  "documento": "30-71422246-1",
+  "medioDePago": "Efectivo",
+  "tipo": "Factura A",
+  "sucursal": "Argentina",
+  "moneda": "ARS",
+  "monedaPorDefecto": "ARS",
+  "puntoDeVenta": "0001",
+  "numero": "04083038",
+  "plazoDePago": 30,
+  "comentario": "Factura de regresion automatica 20261204113038. No operar.",
+  "comentarioDeLaImputacion": "AUTO-QA 04113038",
+  "total": "94600,00",
+  "fecha": "04/12/2026",
+  "file": "AMV-AR-31377"
+}

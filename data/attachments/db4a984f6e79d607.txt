@@ -1,0 +1,5 @@
+Tarifa del BackOffice: 01/01/2026 - 31/12/2031 | USD 68.2 | recargos [{"idioma":"Inglés","tipo":"porPasajero","valor":15.8}]
+Tarjeta del modal: 138
+Fila: Espanol DOM 3 ENE AUTO-QA NO TOCAR - Café de los Angelitos CENA SHOW HALF DAY No aplica para cenas de Navidad y Año Nuevo Consultar suplemento por hoteles en Palermo Español 2 pax Regular USD 138 -> English DOM 3 ENE AUTO-QA NO TOCAR - Café de los Angelitos CENA SHOW HALF DAY No aplica para cenas de Navidad y Año Nuevo Consultar suplemento por hoteles en Palermo Inglés 2 pax Regular USD 168 (subio 30)
+Esperado: Espanol techo(68.2 / 1) x 2 = 138; English techo((68.2 + 15.8) / 1) x 2 = 168
+Total del itinerario: 2808 -> 2838

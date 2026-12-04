@@ -1,0 +1,30 @@
+{
+ "item1Antes": {
+  "texto": "1 TIG/DEL AUTO-QA NO TOCAR - Tigre y Delta Pickup: 08:55 A requerir REGULAR 11/12/2026 1-2 GRUPO SUMMA 94.600ARS 96USD +47,15 %",
+  "tarifa": "REGULAR",
+  "checkin": "11/12/2026",
+  "rooming": "1-2",
+  "proveedor": "GRUPO SUMMA",
+  "costo": {
+   "valor": 94600,
+   "moneda": "ARS"
+  },
+  "venta": {
+   "valor": 96,
+   "moneda": "USD"
+  }
+ },
+ "totalesGrabados": "Totales ¿Cómo se calcula? Costo 0 USD Venta 96 USD Over 0 USD Utilidad 0 USD Utilidad 0 % Over 0 %",
+ "cliente": {
+  "Venta del file": "96",
+  "Facturado": "0",
+  "Cobrado": "0",
+  "Falta cobrar": "96"
+ },
+ "proveedores": {
+  "Costo del file": "63,067",
+  "Facturado": "0",
+  "Pagado": "0",
+  "Falta pagar": "63,067"
+ }
+}

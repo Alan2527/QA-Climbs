@@ -1,0 +1,32 @@
+markup 0.92 -> 0.5
+
+OK   31/01/2026 - 31/12/2026 | Regular | Mínimo 2 pasajeros | columna 4  ->  antes 79  /  esperado 143..147  /  obtenido 145
+OK   01/01/2027 - 31/12/2029 | Regular | Mínimo 2 pasajeros | columna 4  ->  antes 79  /  esperado 143..147  /  obtenido 145
+OK   01/01/2030 - 31/12/2031 | Regular | Mínimo 2 pasajeros | columna 4  ->  antes 79  /  esperado 143..147  /  obtenido 145
+OK   10/01/2026 - 31/12/2026 | Privado | 1 | columna 4  ->  antes 324  /  esperado 594..598  /  obtenido 596
+OK   10/01/2026 - 31/12/2026 | Privado | 2 | columna 4  ->  antes 176  /  esperado 321..325  /  obtenido 323
+OK   10/01/2026 - 31/12/2026 | Privado | 3 | columna 4  ->  antes 129  /  esperado 235..239  /  obtenido 236
+OK   10/01/2026 - 31/12/2026 | Privado | 4 | columna 4  ->  antes 102  /  esperado 185..189  /  obtenido 187
+OK   10/01/2026 - 31/12/2026 | Privado | 5 | columna 4  ->  antes 96  /  esperado 174..178  /  obtenido 176
+OK   10/01/2026 - 31/12/2026 | Privado | 6 | columna 4  ->  antes 86  /  esperado 156..160  /  obtenido 158
+OK   10/01/2026 - 31/12/2026 | Privado | 7 | columna 4  ->  antes 84  /  esperado 152..156  /  obtenido 153
+OK   10/01/2026 - 31/12/2026 | Privado | 8 | columna 4  ->  antes 60  /  esperado 108..112  /  obtenido 110
+OK   10/01/2026 - 31/12/2026 | Privado | 9 | columna 4  ->  antes 57  /  esperado 103..106  /  obtenido 104
+OK   01/01/2027 - 31/12/2029 | Privado | 1 | columna 4  ->  antes 324  /  esperado 594..598  /  obtenido 596
+OK   01/01/2027 - 31/12/2029 | Privado | 2 | columna 4  ->  antes 176  /  esperado 321..325  /  obtenido 323
+OK   01/01/2027 - 31/12/2029 | Privado | 3 | columna 4  ->  antes 129  /  esperado 235..239  /  obtenido 236
+OK   01/01/2027 - 31/12/2029 | Privado | 4 | columna 4  ->  antes 102  /  esperado 185..189  /  obtenido 187
+OK   01/01/2027 - 31/12/2029 | Privado | 5 | columna 4  ->  antes 96  /  esperado 174..178  /  obtenido 176
+OK   01/01/2027 - 31/12/2029 | Privado | 6 | columna 4  ->  antes 86  /  esperado 156..160  /  obtenido 158
+OK   01/01/2027 - 31/12/2029 | Privado | 7 | columna 4  ->  antes 84  /  esperado 152..156  /  obtenido 153
+OK   01/01/2027 - 31/12/2029 | Privado | 8 | columna 4  ->  antes 60  /  esperado 108..112  /  obtenido 110
+OK   01/01/2027 - 31/12/2029 | Privado | 9 | columna 4  ->  antes 57  /  esperado 103..106  /  obtenido 104
+OK   01/01/2030 - 31/12/2031 | Privado | 1 | columna 4  ->  antes 324  /  esperado 594..598  /  obtenido 596
+OK   01/01/2030 - 31/12/2031 | Privado | 2 | columna 4  ->  antes 176  /  esperado 321..325  /  obtenido 323
+OK   01/01/2030 - 31/12/2031 | Privado | 3 | columna 4  ->  antes 129  /  esperado 235..239  /  obtenido 236
+OK   01/01/2030 - 31/12/2031 | Privado | 4 | columna 4  ->  antes 102  /  esperado 185..189  /  obtenido 187
+OK   01/01/2030 - 31/12/2031 | Privado | 5 | columna 4  ->  antes 96  /  esperado 174..178  /  obtenido 176
+OK   01/01/2030 - 31/12/2031 | Privado | 6 | columna 4  ->  antes 86  /  esperado 156..160  /  obtenido 158
+OK   01/01/2030 - 31/12/2031 | Privado | 7 | columna 4  ->  antes 84  /  esperado 152..156  /  obtenido 153
+OK   01/01/2030 - 31/12/2031 | Privado | 8 | columna 4  ->  antes 60  /  esperado 108..112  /  obtenido 110
+OK   01/01/2030 - 31/12/2031 | Privado | 9 | columna 4  ->  antes 57  /  esperado 103..106  /  obtenido 104

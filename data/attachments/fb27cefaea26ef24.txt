@@ -1,0 +1,8 @@
+{
+  "moneda": "ARS",
+  "inicial": "0",
+  "ingreso": "0",
+  "salida": "-1.135.200",
+  "balance": "-1.135.200",
+  "final": "-1.135.200"
+}

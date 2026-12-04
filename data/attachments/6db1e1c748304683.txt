@@ -1,0 +1,1 @@
+{"desde":"01/03/2028","hasta":"31/03/2028","dias":null,"single":110,"doble":66,"triple":55,"menores":null,"cupo":0,"extension":"+10 %"}

@@ -1,0 +1,14 @@
+ID 9976
+{
+  "agencia": "6334",
+  "ejecutivo": "15813",
+  "sucursal": "1",
+  "itinerario": "5059",
+  "referencia": "AUTO-QA 20261204110718",
+  "titulo": "AUTO-QA NO TOCAR - Cotizacion 20261204110718",
+  "pax": 2,
+  "sgl": 0,
+  "dbl": 1,
+  "tpl": 0,
+  "inicio": "03/01/2027"
+}

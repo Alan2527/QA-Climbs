@@ -1,0 +1,2 @@
+Factura de proveedor: 0001-04082211 (id 89736), sin imputar
+Orden de pago: id 38727, sin aprobar

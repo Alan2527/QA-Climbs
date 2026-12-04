@@ -1,0 +1,17 @@
+18852 bytes
+
+OC0000020469OC0000020469
+04/12/2026 08:3504/12/2026 08:35
+Fecha 04/12/202604/12/2026 Fecha
+Vencimiento 04/12/2026
+Cliente A MV - MU LT I VI A JES A RG ENT I NAA MV - MU LT I VI A JES A RG ENT I NA Razón Social MULTIVIAJES ARGENTINA SRL
+Documento CUIT 30-70945570-9 Referencia -
+Observaciones
+O r den de c obr o de r egr es ionO r den de c obr o de r egr es ion
+automatic a 20261204113516. Noautomatic a 20261204113516. No
+oper ar .oper ar . Medio AUTO-QA NO TOCAR - CAJA USD 96
+Monto U S D 96U S D 96 Pendiente U S D 0U S D 0
+Fe c haFe c ha Invoic eInvoic e Fe c ha InFe c ha In FileFile PaxPax T ot al US DT ot al US D As ign US DAs ign US D Com e nt ariosCom e nt arios
+04/12/2026 CC00010-00058855 07/12/2026 AMV-AR-31385 PASAJEROUNO/REGRESIONBBDFBG
+x 2 96 96 AUTO-QA 04113516
+9696 9696

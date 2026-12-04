@@ -1,0 +1,4 @@
+Endpoint: /api/wholesale/itinerary/userfiles/
+HTTP 200
+Tamano de la respuesta: 714 caracteres
+Trae el viaje del pasajero (reserva 30161): SI

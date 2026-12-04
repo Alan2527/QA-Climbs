@@ -1,0 +1,4 @@
+items: 1500 + 418 + 2 + 138 + 30 + 612 = 2700
+destinos: Buenos Aires BUE 03/01/2027 → 06/01/2027 3 noches 5 servicios 5 Costo 1.953,33 USD Venta 2.088 USD Utilidad 134,67 USD +6,89% Servicios
+Ushuaia USH 06/01/2027 → 08/01/2027 2 noches 1 servicio 1 Costo 612 USD Venta 612 USD Utilidad 0 USD 0% Servicios
+Totales: Totales ¿Cómo se calcula? Costo 0 USD Venta 2.700 USD Over 0 USD Utilidad 0 USD Utilidad 0 % Over 0 %

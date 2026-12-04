@@ -1,0 +1,2 @@
+AUTO-QA NO TOCAR - CAJA USD: {"inicial":0,"ingreso":768,"salida":0,"balance":768,"final":768}
+AUTO-QA NO TOCAR - CAJA ARS: {"inicial":0,"ingreso":0,"salida":-1135200,"balance":-1135200,"final":-1135200}

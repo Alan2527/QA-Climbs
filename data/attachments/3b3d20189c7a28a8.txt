@@ -1,0 +1,28 @@
+209565 bytes
+
+OP0000038725
+04/12/2026 08:21
+Fecha 04/12/2026 Fecha
+vencimiento 04/12/2026
+Proveedor GRUPO SUMMA Razón social GRUPO SUMMA SRL
+Documento CUIT 30-71422246-1 Referencia -
+Observ. Orden de pago de regresion automatica
+20261204112105. No operar. Cotización 1.500
+Datos bancarios - Monto ARS 94.600
+Factura TC Importes
+ARS Asig. ARS Importes
+USD Asig. USD Fecha Comentarios
+FCA0001-04082105 1.450
+Total factura:
+94.600
+Ret.: 0
+Pagable:
+94.600
+94.600
+Total factura:
+65,241
+Ret.: 0
+Pagable:
+65,241
+65,241 04/12/2026 AUTO-QA 04112105
+TOTAL 94.600 94.600 65,241 65,241

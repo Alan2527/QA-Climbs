@@ -1,0 +1,20 @@
+{
+ "servicio": {
+  "texto": "TIG/DEL AUTO-QA NO TOCAR - Recargo fijo ARS A requerir REGULAR 2 ARS USD",
+  "checkin": "11/12/2026",
+  "rooming": "1-2",
+  "costo": 94600,
+  "monedaDeCosto": "ARS",
+  "venta": 96,
+  "monedaDeVenta": "USD"
+ },
+ "adicional": {
+  "texto": "Adicional Idioma English (AUTO-QA NO TOCAR - Recargo fijo ARS)* A requerir REGULAR 2 ARS USD",
+  "checkin": "11/12/2026",
+  "rooming": "1-2",
+  "costo": 30000,
+  "monedaDeCosto": "ARS",
+  "venta": 30,
+  "monedaDeVenta": "USD"
+ }
+}

@@ -1,0 +1,5 @@
+Tarifa del BackOffice: 01/01/2026 - 31/12/2031 | Regular | USD 68.2 | recargo {"idioma":"Inglés","tipo":"porPasajero","valor":15.8}
+Markup: 0.4
+Esperado por persona: techo((costo + recargo) / cotizacion / 0.4) = 210
+Ficha: por persona 208, total USD 416 (2 pax)
+Carrito: USD 416

@@ -1,0 +1,2 @@
+La reserva 26958 no ofrece "Cancelar reserva": La reserva no existe o no es tuya. Volver a reservas
+Cotizacion 9978 borrada

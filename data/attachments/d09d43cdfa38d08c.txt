@@ -1,0 +1,2 @@
+HTTP 200
+URL final: https://climbs-qa.amv.travel/login?return=%2Fhotels%2Frooms

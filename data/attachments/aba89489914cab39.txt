@@ -1,0 +1,38 @@
+[
+ {
+  "id": "369422",
+  "orden": "3",
+  "detalle": "TIG/DEL AUTO-QA NO TOCAR - Recargo fijo ARS",
+  "tarifa": "REGULAR",
+  "checkin": "07/12/2026",
+  "checkout": "",
+  "rooming": "1-2",
+  "proveedor": "EXPEDICIONES",
+  "costo": {
+   "moneda": "ARS",
+   "valor": 94600
+  },
+  "venta": {
+   "moneda": "USD",
+   "valor": 96
+  }
+ },
+ {
+  "id": "369423",
+  "orden": "3",
+  "detalle": "Adicional Idioma English (AUTO-QA NO TOCAR - Recargo fijo ARS)",
+  "tarifa": "REGULAR",
+  "checkin": "07/12/2026",
+  "checkout": "",
+  "rooming": "1-2",
+  "proveedor": "EXPEDICIONES",
+  "costo": {
+   "moneda": "ARS",
+   "valor": 30000
+  },
+  "venta": {
+   "moneda": "USD",
+   "valor": 30
+  }
+ }
+]

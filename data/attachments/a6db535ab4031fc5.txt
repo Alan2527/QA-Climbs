@@ -1,0 +1,15 @@
+{
+  "nombre": "",
+  "apellido": "",
+  "email": "",
+  "usuario": "",
+  "agencia": "AUTO-QA NO TOCAR - Markups B",
+  "pais": "Argentina",
+  "tipo": "Agencia - Vendedor",
+  "moneda": "USD",
+  "estado": "Pendiente blanqueo de clave",
+  "estadoEditable": false,
+  "habilitado": true,
+  "veMarkup": true,
+  "tipoValor": "3"
+}

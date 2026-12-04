@@ -1,0 +1,1 @@
+GET /api/wholesale/passenger/sixConfig -> HTTP 200

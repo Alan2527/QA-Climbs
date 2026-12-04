@@ -1,0 +1,15 @@
+{
+  "mercado": {
+    "hotel": 0.8,
+    "servicio": 0.6
+  },
+  "markups": {
+    "hotel": null,
+    "servicio": null
+  },
+  "cambio": {
+    "manual": false,
+    "valor": 1000,
+    "texto": "Sin cotización propia usa la del país o la general: 1.000,00."
+  }
+}

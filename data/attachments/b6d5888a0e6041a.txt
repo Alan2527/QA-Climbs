@@ -1,0 +1,11 @@
+{
+ "id": "26970",
+ "codigo": "BO00026970",
+ "referencia": "AUTO-QA 20261204111848",
+ "marcas": [
+  "BO00026970",
+  "AUTO-QA 20261204111848",
+  "PasajeroUno RegresionBBBIEI",
+  "PasajeroDos RegresionBBBIEI"
+ ]
+}

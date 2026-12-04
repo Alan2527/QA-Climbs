@@ -1,0 +1,5 @@
+Tarifa del BO: 01/01/2027 - 31/12/2029 | USD 72.5 | recargo {"idioma":"Inglés","tipo":"porPasajero","valor":15.5}
+Markup de Peru 0.92 x usuario 1 = 0.92
+Esperado por persona: techo((costo + recargo) / 0.92) = 96
+Ficha: por persona 94, total USD 188 (2 pax)
+Carrito: USD 188

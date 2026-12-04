@@ -1,0 +1,12 @@
+{
+  "hoteles": [
+    "USD 1.500",
+    "USD 612"
+  ],
+  "habitacion": {
+    "rotulo": "DBL",
+    "importe": "USD 2.112"
+  },
+  "servicios": "USD 726",
+  "total": "USD 2.838"
+}

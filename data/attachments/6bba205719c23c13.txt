@@ -1,0 +1,46 @@
+ok  Hotel 15431 › Detalle
+ok  Hotel 15431 › Ficha técnica
+ok  Hotel 15431 › Proveedores
+ok  Hotel 15431 › Imágenes
+ok  Hotel 15431 › Videos
+ok  Hotel 15431 › Habitaciones
+ok  Hotel 15431 › Amenities
+ok  Hotel 15431 › Puntos de interés
+ok  Hotel 15431 › Políticas
+ok  Hotel 15431 › Integración
+ok  Hotel 15431 › IA
+ok  Habitacion 18388 › Detalle
+ok  Habitacion 18388 › Tarifas
+ok  Habitacion 18388 › Observaciones
+ok  Habitacion 18388 › Freesale
+ok  Habitacion 18388 › Estadía mínima
+ok  Servicio 7968 › Detalle
+ok  Servicio 7968 › Proveedores
+ok  Servicio 7968 › Imágenes
+ok  Servicio 7968 › Videos
+ok  Servicio 7968 › Incluye / No incluye
+ok  Servicio 7968 › Tarifas
+ok  Servicio 7968 › Operatividad
+ok  Servicio 7968 › Recogida por hotel
+ok  Servicio 7968 › Observaciones
+ok  Agencia 6338 › Datos
+ok  Agencia 6338 › Markup
+ok  Agencia 6338 › Usuarios (1)
+ok  Agencia 6338 › Configuración de productos
+ok  Agencia 6338 › Manejo de Tarifas
+ok  Agencia 6338 › App del pasajero
+ok  Mercado 40 › Por defecto
+ok  Mercado 40 › Manual
+ok  Serie 20 › Detalle
+ok  Serie 20 › Paquetes 1
+ok  Serie 20 › Salidas
+ok  Serie 20 › Tarifas
+ok  Serie 20 › Cupos
+ok  Serie 20 › Opcionales
+ok  Serie 20 › Guías
+ok  Paquete 5067 › Detalle
+ok  Paquete 5067 › Imágenes
+ok  Paquete 5067 › Videos
+ok  Paquete 5067 › Destinos 1
+ok  Paquete 5067 › Hotelería 4
+ok  Paquete 5067 › Servicios 2

@@ -1,0 +1,38 @@
+[al abrir]
+  AUTO-QA NO TOCAR - Tigre y Delta: Regular 120 / Privado 523
+  Buenos Aires y sus personajes: Regular 3575 / Privado -
+  City Tour: Regular 83 / Privado 365
+  City Tour Full Day: Regular 468 / Privado 845
+  Delta Premium: Regular 220 / Privado 648
+  Fiesta Gaucha Estancia Santa Susana: Regular 523 / Privado -
+  Full Day Colonia - Privado: Regular - / Privado 820
+  Full Day Montevideo - Privado: Regular - / Privado 1230
+  La Plata: Regular 365 / Privado -
+  Parque de la Costa: Regular 198 / Privado -
+[pagina 2]
+  Aeropuerto Doméstico / Hotel céntrico con servicio de guía: Regular - / Privado 55
+  AUTO-QA NO TOCAR - Aeropuerto Internacional / Hotel céntrico con servicio de guía: Regular - / Privado 3
+  AUTO-QA NO TOCAR - Café de los Angelitos: Regular 173 / Privado -
+  El Viejo Almacén: Regular 160 / Privado 165
+  Gala Tango: Regular 323 / Privado -
+  Hora adicional a disposición / espera: Regular - / Privado 50
+  La Ventana: Regular 185 / Privado -
+  Rojo Tango: Regular - / Privado 593
+  Tango Porteño: Regular 198 / Privado -
+  Temaikén - Bioparque: Regular 235 / Privado -
+[vuelta a la pagina 1]
+  AUTO-QA NO TOCAR - Tigre y Delta: Regular 120 / Privado 523
+  Buenos Aires y sus personajes: Regular 3575 / Privado -
+  City Tour: Regular 83 / Privado 365
+  City Tour Full Day: Regular 468 / Privado 845
+  Delta Premium: Regular 220 / Privado 648
+  Fiesta Gaucha Estancia Santa Susana: Regular 523 / Privado -
+  Full Day Colonia - Privado: Regular - / Privado 820
+  Full Day Montevideo - Privado: Regular - / Privado 1230
+  La Plata: Regular 365 / Privado -
+  Parque de la Costa: Regular 198 / Privado -
+[busqueda "Tigre y Delta"]
+  AUTO-QA NO TOCAR - Tigre y Delta: Regular 120 / Privado 523
+  Tigre y Delta con Almuerzo en Centro de la Ciudad: Regular - / Privado - / Este servicio no opera el 04/01/2027. Opera Regular: todos los días; Privado: de lunes a viernes.
+  Tigre y Delta con almuerzo en la Isla: Regular 440 / Privado -
+  Tigre y Delta con brunch en Tigre: Regular 358 / Privado -

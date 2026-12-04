@@ -1,0 +1,15 @@
+CT_Quote 54906, referencia AUTO-QA AGREGAR 20261204110856, markup 0.8
+LujoAUTO-QA NO TOCAR - Park Hyatt Palacio DuhauA REQUERIR
+King Deluxe - Edificio Posadas ..
+USD 1.875
+LujoAUTO-QA NO TOCAR - Arakur Resort & SpaA REQUERIR
+Standard (Solo MAT)
+USD 765
+DBL
+USD 2.640
+SERVICIOS
+USD 699
+TOTAL
+USD 3.339
+Continuar
+ARMAR OPCIÓN

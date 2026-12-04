@@ -1,0 +1,5 @@
+File: AMV-AR-31370
+Factura de proveedor: 0001-04082105
+Orden de pago: OP0000038725 (id 38725)
+Caja: AUTO-QA NO TOCAR - CAJA ARS
+Pagado: ARS 94600,00

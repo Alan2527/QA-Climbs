@@ -1,0 +1,1 @@
+Ya hay una observación en ese idioma del 01/08/2028 al 15/08/2028: los rangos no se pueden superponer.

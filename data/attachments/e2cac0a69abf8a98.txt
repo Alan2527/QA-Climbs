@@ -1,0 +1,5 @@
+PasajeroUno | RegresionBBBGCD | QA041116231 | Argentina | 01/03/1990 | -- | ADL
+PasajeroDos | RegresionBBBGCD | QA041116232 | Argentina | 02/03/1990 | -- | ADL
+PasajeroTres | RegresionBBBGCD | QA041116233 | Argentina | 03/03/1990 | -- | ADL
+PasajeroCuatro | RegresionBBBGCD | QA041116234 | Argentina | 04/03/1990 | -- | ADL
+PasajeroCinco | RegresionBBBGCD | QA041116235 | Argentina | 07/12/2018 | -- | CHD

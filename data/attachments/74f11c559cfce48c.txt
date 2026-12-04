@@ -1,0 +1,9 @@
+asistente (tarifa de la habitacion) USD 1500
+asistente (total)            USD 3500
+resumen final (total)        USD 3500
+historial (total)            USD 3500
+bandeja (columna V)          (sin moneda) 3500
+detalle (Venta del item)     (sin moneda) (no se pudo leer)
+detalle (V. Markup del item) (sin moneda) (no se pudo leer)
+file (Venta del item)        USD 1166.67
+file (Venta en Totales)      USD 3500

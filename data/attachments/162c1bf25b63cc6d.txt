@@ -1,0 +1,5 @@
+Tarifa del BackOffice: 01/07/2026 - 31/12/2031 | Regular | ARS 47300 | recargo {"idioma":"Inglés","tipo":"porPasajero","valor":4730}
+Markup: 0.5
+Esperado por persona: techo((costo + recargo) / cotizacion / 0.5) = 105
+Ficha: por persona 105, total USD 210 (2 pax)
+Carrito: USD 210

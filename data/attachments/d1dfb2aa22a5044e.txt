@@ -1,0 +1,1 @@
+Filas: 584 · Debe sumado: 55235 · Haber sumado: 22424 · Pantalla: {"Debe":55235,"Haber":22424,"Saldo":32811}

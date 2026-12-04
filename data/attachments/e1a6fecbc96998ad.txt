@@ -1,0 +1,7 @@
+{
+ "id": "26978",
+ "codigo": "BO00026978",
+ "referencia": "AUTO-QA 20261204112258",
+ "agencia": "AMV. TRAVEL",
+ "fila": "BO00026978 04/12/2026 08:23 AUTO-QA 20261204112258 PasajeroUno RegresionBBCCFI AMV. TRAVEL pablo1 · Buenos Aires, Argentina Reserva cancelada USD 500"
+}

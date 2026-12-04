@@ -1,0 +1,4 @@
+1190 bytes
+
+Nº de OP | Proveedor | Razón social | Fecha de creación | Moneda | Monto | Tipo de OP | Observación |
+OP0000038723 | GRUPO SUMMA | GRUPO SUMMA SRL | 04/12/2026 | ARS | 94600 | Pago a proveedor | Orden de pago de regresion automatica 20261204111848. No operar. |

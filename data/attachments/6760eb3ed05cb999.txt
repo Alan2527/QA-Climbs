@@ -1,0 +1,4 @@
+observaciones: ["No aplica para cenas de Navidad y Año Nuevo","Consultar suplemento por hoteles en Palermo"]
+barra: [{"texto":"02:00","meses":"","items":[],"esCalendario":false},{"texto":"ES, EN, PT","meses":"","items":["Español","English","Portuguese"],"esCalendario":false},{"texto":"Todos los dias","meses":"Ene–Mar, May–Jul, Oct–Dic","items":["• Días: Todos los dias","• Temporada: enero a marzo, mayo a julio, octubre a diciembre"],"esCalendario":true}]
+amenities: [{"estado":"Incluye","nombre":"Bebidas","nota":"Copa de bienvenida y bebidas libres durante la cena"},{"estado":"No incluye","nombre":"Almuerzo","nota":"Texto de prueba."}]
+tags: ["AUTO-QA Gastronomía"]

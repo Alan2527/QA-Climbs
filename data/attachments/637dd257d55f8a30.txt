@@ -1,0 +1,14 @@
+210925 bytes
+
+OC0000020466
+04/12/2026 08:20
+Fecha 04/12/2026 Fecha vencimiento 04/12/2026
+Cliente MULTIVIAJES ARGENTINA SRL Razón social MULTIVIAJES ARGENTINA SRL
+Documento CUIT 30-70945570-9 Referencia -
+Observ. Orden de cobro de regresion automatica
+20261204111957. No operar. Medio AUTO-QA NO TOCAR - CAJA USD 96
+Monto USD 96 Pendiente USD 0
+Fecha Invoice Fecha in File Pax Total USD Asign USD Comentarios
+04/12/2026 CC00010-00058848 11/12/2026 AMV-AR-31368 PASAJEROUNO/REGRESIONBBBJFH
+x 2 96 96 AUTO-QA 04111957
+96 96

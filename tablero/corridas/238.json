@@ -1,0 +1,24 @@
+{
+  "corrida": 238,
+  "fecha": "2026-12-04T12:30:08.972Z",
+  "duracionMs": null,
+  "estado": "sin-resultados",
+  "suite": "todas",
+  "filtro": null,
+  "evento": "workflow_dispatch",
+  "commit": "9d0701ca655e00b99b505bcc43e6ba346ffce6e0",
+  "enlaces": {
+    "allure": "https://alan2527.github.io/QA-Climbs/238/",
+    "github": "https://github.com/Alan2527/QA-Climbs/actions/runs/47321396449"
+  },
+  "totales": {
+    "total": 0,
+    "paso": 0,
+    "fallo": 0,
+    "inestable": 0,
+    "omitida": 0
+  },
+  "areas": {},
+  "erroresGlobales": [],
+  "pruebas": []
+}

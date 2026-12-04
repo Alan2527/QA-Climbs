@@ -1,0 +1,4 @@
+Endpoint: /api/wholesale/bookingservice/getbookpassengers/?book=25513
+HTTP 401
+Tamano de la respuesta: 165 caracteres
+Trae los pasajeros (nombre "PasajeroSix"): no

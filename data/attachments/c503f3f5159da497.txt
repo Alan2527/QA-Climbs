@@ -1,0 +1,32 @@
+130932 bytes
+
+Multiviajes Argentina
+Av. Córdoba 673 3°A Capital Federal
+Tel. Tel. 50313060
+IVA RESPONSABLE INSCRIPTO
+CC Carta de Cobranza
+Comp. Nro: 00010-00058847
+Fecha emisión: 04/12/2026
+Inicio de actividad: 01/02/2006
+Nombre: MULTIVIAJES ARGENTINA SRL
+Documento: CUIT 30-70945570-9
+Cod. fiscal:
+Concepto: Servicios
+Condición de venta: Bank Transfer
+Domicilio: CORDOBA 673 PISO 3 OF A
+Condición frente al IVA: Resp. Inscripto
+Periodo de servicio: 11/12/2026 al 11/12/2026
+Remito nro: -
+Cód. Concepto Cant. Precio unit. % Bonif. Importe
+00001 Servicios para sus pasajeros según relación adjunta 2 53,000 0,000 106,000
+PAX: PASAJEROUNO/REGRESIONBBBFBH X 2
+Número de file: AMV-AR-31360
+Observaciones: Factura de regresion automatica 20261204111517.
+No operar.
+Importe sub total: USD 106,000
+Importe exento: USD 0,00
+Importe otros tributos: USD 0,00
+Importe total: USD 106,000
+-21001026120408155493202611264
+CFI: 26120408155493
+Fecha de vto: 26/11/2026

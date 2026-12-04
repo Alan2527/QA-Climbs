@@ -1,0 +1,3 @@
+Tarifa: 01/07/2026 - 31/12/2031 | ARS 47300 | recargos [{"idioma":"Inglés","tipo":"porPasajero","valor":4730}] | markup 0.5
+Precio por persona: esperado USD 105 / ficha USD 105
+Total: esperado USD 210 (2 pax) / ficha USD 210

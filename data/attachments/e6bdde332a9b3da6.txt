@@ -1,0 +1,5 @@
+Tarifa del BackOffice: 01/01/2026 - 31/12/2031 | USD 68.2 | recargos [{"idioma":"Inglés","tipo":"porPasajero","valor":15.8}]
+Tarjeta del modal (con cotizacion 0.8): 173
+Fila: Espanol USD 173 -> English USD 210 (subio 37)
+Esperado: subir recargo 15.8 x 2 pax / (markup de la agencia 1 x cotizacion 0.8) = 39.50 (38-41); sin el markup de la cotizacion subiria 31.6
+Total del itinerario: 3632 -> 3669

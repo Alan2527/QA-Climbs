@@ -1,0 +1,3 @@
+Recargo English: {"idioma":"Inglés","tipo":"porPasajero","valor":4730} -> ARS 4730 por persona
+Costo del adicional esperado: ARS 9460 / en el file: ARS 9460
+Venta del servicio + adicional esperada: techo((47300 + 4730) / cotizacion) x 2 = USD 106 / en el file: 86 + 20 = 106

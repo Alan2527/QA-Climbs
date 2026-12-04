@@ -1,0 +1,12 @@
+{
+ "id": "26995",
+ "codigo": "BO00026995",
+ "referencia": "AUTO-QA 20261204113741",
+ "agencia": "AMV. TRAVEL",
+ "marcas": [
+  "BO00026995",
+  "AUTO-QA 20261204113741",
+  "PasajeroUno RegresionBBDHEB",
+  "PasajeroDos RegresionBBDHEB"
+ ]
+}

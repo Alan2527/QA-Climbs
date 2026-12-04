@@ -1,0 +1,15 @@
+Día 1 Buenos Aires
+ |  | 1 | 03/01/27 | AUTO-QA NO TOCAR - Tigre y Delta | 2 | ARS | 0,60 | 0 | 0 | 0 | 0 | No | 
+ |  | 2 | 03/01/27 | AUTO-QA NO TOCAR - Aeropuerto Internacional/ Hotel Céntrico con servicio de guía | 2 | ARS | 0,60 | 0 | 0 | 0 | 0 | No | 
+ |  | 3 | 03/01/27 |  | 2 | USD | 0,60 | 0 | 0 | 0 | 0 | No | 
+ | Agregar servicio
+Día 2 Buenos Aires
+ | Agregar servicio
+Día 3 Buenos Aires
+ | Agregar servicio
+Día 4 Buenos Aires → Ushuaia
+ | Agregar servicio
+Día 5 Ushuaia
+ | Agregar servicio
+Día 6 Ushuaia
+ | Agregar servicio

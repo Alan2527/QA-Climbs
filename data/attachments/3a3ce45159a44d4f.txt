@@ -1,0 +1,4 @@
+Endpoint: /passenger/getroomingbyfileid/?fileid=33379
+HTTP 401
+Tamano de la respuesta: 165 caracteres
+Trae los pasajeros del file (nombre "PasajeroSix"): no

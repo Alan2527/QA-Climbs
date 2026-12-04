@@ -1,0 +1,4 @@
+Tarifa del BackOffice: 01/07/2026 - 30/06/2029 | ARS 47300 | recargo {"idioma":"Inglés","tipo":"porPasajero","valor":15000} x 2 pax = 30000
+Sin recargo: costo 94600, venta USD 96 (venta/costo 0.001014799154334038)
+Con English: costo ARS 124.600, venta USD 126
+Esperado: costo 124600, venta techo((47300 + 15000) / cotizacion / 1) x 2 = 126 (sin idioma 96)

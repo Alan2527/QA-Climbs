@@ -1,0 +1,28 @@
+{
+  "item": "AUTO-QA NO TOCAR - Tigre y Delta",
+  "textoEnElBO": "Tigre y Delta",
+  "terminoDeBusqueda": "Tigre y Delta",
+  "modalidad": "Regular",
+  "fecha": "11/12/2026",
+  "referencia": "AUTO-QA 20261204113356",
+  "observaciones": "Reserva de regresion automatica 20261204113356. No operar.",
+  "detalleDelItem": "Vuelo de llegada AR1234 20261204113356",
+  "cantidadPax": 2,
+  "pasajeros": [
+    {
+      "nombre": "PasajeroUno",
+      "apellido": "RegresionBBDDFG",
+      "pasaporte": "QA041133561",
+      "nacimiento": "01/03/1990",
+      "nacionalidad": "Argentina"
+    },
+    {
+      "nombre": "PasajeroDos",
+      "apellido": "RegresionBBDDFG",
+      "pasaporte": "QA041133562",
+      "nacimiento": "02/03/1990",
+      "nacionalidad": "Argentina"
+    }
+  ],
+  "solapa": "Carrito de compras"
+}

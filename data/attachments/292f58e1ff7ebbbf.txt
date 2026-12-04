@@ -1,0 +1,10 @@
+{
+ "Servicio / Hotel": "TIG/DEL AUTO-QA NO TOCAR - Tigre y Delta",
+ "Detalle": "Excursión",
+ "Tipo de tarifa": "REGULAR 1-1",
+ "Oper. / Proveedor": "Expediciones EXPEDICIONES",
+ "Costo": "ARS 94.600,00",
+ "Venta": "USD 96,00",
+ "Idioma": "Elija el idioma Español English (+4.730,00) Portuguese",
+ "D": ""
+}

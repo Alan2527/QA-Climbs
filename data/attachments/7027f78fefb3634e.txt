@@ -1,0 +1,3 @@
+items: 500 = 500
+destinos: Buenos Aires BUE 11/12/2026 → 12/12/2026 1 noche 1 servicio 1 Costo 500 USD Venta 500 USD Utilidad 0 USD 0% Servicios
+Totales: Totales ¿Cómo se calcula? Costo 0 USD Venta 500 USD Over 0 USD Utilidad 0 USD Utilidad 0 % Over 0 %

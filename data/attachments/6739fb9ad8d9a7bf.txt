@@ -1,0 +1,5 @@
+ESPERADO:
+1 | CAFE DE LOS ANGELITOS | Cafe de los angelitos | 
+
+EN PANTALLA:
+1 | CAFE DE LOS ANGELITOS | Cafe de los angelitos | 

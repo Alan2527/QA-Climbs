@@ -1,0 +1,4 @@
+1074 bytes
+
+Factura | Proveedor | Razón social | Fecha de creación | Moneda | Monto | Observación |
+FCA0001-04081733 | GRUPO SUMMA | GRUPO SUMMA SRL | 04/12/2026 | ARS | 94600 | Factura de regresion automatica 20261204111733. No operar. |

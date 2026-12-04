@@ -1,0 +1,1 @@
+Con la cantidad vacia el aviso es "La cantidad de pasajeros es menor a los pasajeros cargados." (el portal actual dice "Completá la cantidad de pasajeros"). Bloquea y marca el campo igual.

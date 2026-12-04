@@ -1,0 +1,7 @@
+14339 bytes
+
+[Sheet1]
+Listado de facturas sin asignar . Backoffice | Listado de facturas sin asignar . Backoffice | Listado de facturas sin asignar . Backoffice | Listado de facturas sin asignar . Backoffice | Listado de facturas sin asignar . Backoffice | Listado de facturas sin asignar . Backoffice | Listado de facturas sin asignar . Backoffice
+Factura | Proveedor | Razon Social | Fecha de Creacion | Moneda | Monto | Observacion
+FCA0001-04083240 | GRUPO SUMMA | GRUPO SUMMA SRL | 04/12/2026 | ARS | 94,6 | Factura de regresion automatica 20261204113240. No operar.
+| | | | | 94,6

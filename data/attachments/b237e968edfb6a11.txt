@@ -1,0 +1,5 @@
+File: AMV-AR-31388
+Factura de proveedor: 0001-04090858
+Orden de pago: OP0000038737 (costo ARS 94600)
+Carta al cliente: CC00010-00058856
+Orden de cobro: OC0000020470 (venta USD 96)

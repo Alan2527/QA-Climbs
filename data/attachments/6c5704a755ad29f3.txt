@@ -1,0 +1,5 @@
+Reserva: BO00026984
+File: AMV-AR-31377 (id 34675)
+Factura de proveedor: 0001-04083038 (id 89741)
+Proveedor: GRUPO SUMMA SRL
+Total imputado: ARS 94600,00

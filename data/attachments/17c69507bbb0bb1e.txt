@@ -1,0 +1,3 @@
+items: 1166.67 + 1166.67 + 1166.66 = 3500
+destinos: Buenos Aires BUE 07/12/2026 → 09/12/2026 2 noches 3 servicios 3 Costo 0 USD Venta 3.500 USD Utilidad 3.500 USD Servicios
+Totales: Totales ¿Cómo se calcula? Costo 0 USD Venta 3.500 USD Over 0 USD Utilidad 0 USD Utilidad 0 % Over 0 %

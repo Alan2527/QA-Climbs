@@ -1,0 +1,2 @@
+Perú: {"manual":false,"hotel":0.88,"servicio":0.92}
+Argentina: {"manual":true,"hotel":0.8,"servicio":0.6}

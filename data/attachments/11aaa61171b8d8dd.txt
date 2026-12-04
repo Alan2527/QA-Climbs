@@ -1,0 +1,4 @@
+1208 bytes
+
+ID | File | Nº fact. | Detalle | Fecha(s) | Moneda | M. costo | Costo asignado | Proveedor |
+369418 | 31365 | - | TIG/DEL AUTO-QA NO TOCAR - Tigre y Delta* | 11/12/2026 | ARS | 94600 | 0 | GRUPO SUMMA |
